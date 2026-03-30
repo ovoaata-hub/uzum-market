@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uzum Sellers — Admin Panel</title>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --purple: #7000FF; --bg: #f0f0f0; --white: #fff; --border: #e0e0e0; --muted: #888; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Geologica',sans-serif; background:var(--bg); color:#1a1a2e; min-height:100vh; }
+  .header {
+    background:white; border-bottom:1px solid var(--border);
+    padding:0 32px; height:56px; display:flex; align-items:center; justify-content:space-between;
+    position:sticky; top:0; z-index:10;
+  }
+  .logo { font-weight:800; font-size:16px; color:var(--purple); }
+  .logo span { color:#1a1a2e; font-weight:400; }
+  .badge { background:var(--purple); color:white; padding:4px 12px; border-radius:20px; font-size:12px; font-weight:600; }
+  .main { max-width:1200px; margin:0 auto; padding:32px 24px; }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:32px; }
+  .stat { background:white; border-radius:14px; padding:20px 24px; }
+  .stat .n { font-size:32px; font-weight:800; color:var(--purple); }
+  .stat .l { font-size:13px; color:var(--muted); margin-top:4px; }
+  .section { background:white; border-radius:16px; overflow:hidden; margin-bottom:24px; }
+  .sec-head {
+    padding:16px 24px; border-bottom:1px solid var(--border);
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .sec-head h2 { font-size:15px; font-weight:700; }
+  .refresh-btn {
+    background:var(--bg); border:none; border-radius:8px; padding:6px 14px;
+    font-size:13px; font-weight:600; cursor:pointer; font-family:'Geologica',sans-serif;
+    transition:background 0.2s;
+  }
+  .refresh-btn:hover { background:var(--border); }
+  table { width:100%; border-collapse:collapse; }
+  th { padding:10px 20px; text-align:left; font-size:12px; font-weight:600; color:var(--muted); border-bottom:1px solid var(--border); background:#fafafa; }
+  td { padding:12px 20px; font-size:13px; border-bottom:1px solid #f5f5f5; }
+  tr:last-child td { border-bottom:none; }
+  tr:hover td { background:#fafafa; }
+  .pill { display:inline-block; padding:3px 10px; border-radius:20px; font-size:11px; font-weight:600; }
+  .pill-purple { background:rgba(112,0,255,0.1); color:var(--purple); }
+  .pill-green { background:rgba(0,180,100,0.1); color:#00b464; }
+  .empty { text-align:center; padding:40px; color:var(--muted); font-size:14px; }
+  .loading { text-align:center; padding:32px; color:var(--muted); }
+  .api-url { font-size:12px; color:var(--muted); font-family:monospace; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">uzum <span>sellers</span> — Admin Panel</div>
+  <div style="display:flex;align-items:center;gap:10px;">
+    <span class="api-url">localhost:5000</span>
+    <span class="badge" id="status-badge">⏳ Tekshirilmoqda...</span>
+  </div>
+</div>
+
+<div class="main">
+  <div class="stats">
+    <div class="stat">
+      <div class="n" id="total-users">—</div>
+      <div class="l">Jami foydalanuvchilar</div>
+    </div>
+    <div class="stat">
+      <div class="n" id="total-logins">—</div>
+      <div class="l">Jami kirishlar</div>
+    </div>
+    <div class="stat">
+      <div class="n" id="today-users">—</div>
+      <div class="l">Bugungi yangi a'zolar</div>
+    </div>
+  </div>
+
+  <!-- USERS TABLE -->
+  <div class="section">
+    <div class="sec-head">
+      <h2>👤 Ro'yxatdan o'tgan foydalanuvchilar</h2>
+      <button class="refresh-btn" onclick="loadAll()">🔄 Yangilash</button>
+    </div>
+    <div id="users-wrap"><div class="loading">Yuklanmoqda...</div></div>
+  </div>
+
+  <!-- LOGINS TABLE -->
+  <div class="section">
+    <div class="sec-head">
+      <h2>🔐 Kirish jurnali (oxirgi 100 ta)</h2>
+      <button class="refresh-btn" onclick="loadAll()">🔄 Yangilash</button>
+    </div>
+    <div id="logins-wrap"><div class="loading">Yuklanmoqda...</div></div>
+  </div>
+</div>
+
+<script>
+const API = 'http://localhost:5000/api';
+
+async function loadAll() {
+  await Promise.all([loadUsers(), loadLogins()]);
+}
+
+async function loadUsers() {
+  const wrap = document.getElementById('users-wrap');
+  try {
+    const res = await fetch(API + '/users');
+    const data = await res.json();
+    document.getElementById('status-badge').textContent = '✅ Ulangan';
+    document.getElementById('status-badge').style.background = '#00b464';
+    const users = data.users || [];
+    document.getElementById('total-users').textContent = users.length;
+    const today = new Date().toISOString().slice(0,10);
+    document.getElementById('today-users').textContent = users.filter(u => u.created_at && u.created_at.startsWith(today)).length;
+
+    if (!users.length) { wrap.innerHTML = '<div class="empty">Hali foydalanuvchi yo\'q</div>'; return; }
+
+    wrap.innerHTML = `<table>
+      <thead><tr>
+        <th>ID</th><th>Ism</th><th>Biznes</th><th>Telefon</th><th>Email</th><th>Rol</th><th>Sana</th>
+      </tr></thead>
+      <tbody>${users.map(u=>`<tr>
+        <td>#${u.id}</td>
+        <td><b>${u.name||'—'}</b></td>
+        <td>${u.business||'—'}</td>
+        <td>${u.phone||'—'}</td>
+        <td>${u.email||'—'}</td>
+        <td><span class="pill pill-purple">${u.role||'seller'}</span></td>
+        <td>${(u.created_at||'').slice(0,16)}</td>
+      </tr>`).join('')}</tbody>
+    </table>`;
+  } catch(e) {
+    document.getElementById('status-badge').textContent = '❌ Ulanmadi';
+    document.getElementById('status-badge').style.background = '#e53e3e';
+    wrap.innerHTML = '<div class="empty">❌ Server bilan aloqa yo\'q. <b>python app.py</b> ni ishga tushiring.</div>';
+  }
+}
+
+async function loadLogins() {
+  const wrap = document.getElementById('logins-wrap');
+  try {
+    const res = await fetch(API + '/logins');
+    const data = await res.json();
+    const logins = data.logins || [];
+    document.getElementById('total-logins').textContent = logins.length;
+    if (!logins.length) { wrap.innerHTML = '<div class="empty">Hali kirish amalga oshirilmagan</div>'; return; }
+    wrap.innerHTML = `<table>
+      <thead><tr>
+        <th>ID</th><th>Foydalanuvchi</th><th>Kirgan identifier</th><th>IP</th><th>Sana</th>
+      </tr></thead>
+      <tbody>${logins.map(l=>`<tr>
+        <td>#${l.id}</td>
+        <td>${l.name||'—'}</td>
+        <td>${l.phone_or_email||'—'}</td>
+        <td><span class="pill pill-green">${l.ip||'—'}</span></td>
+        <td>${(l.created_at||'').slice(0,16)}</td>
+      </tr>`).join('')}</tbody>
+    </table>`;
+  } catch(e) {
+    wrap.innerHTML = '<div class="empty">❌ Ma\'lumot yuklanmadi</div>';
+  }
+}
+
+// Auto-refresh every 10 seconds
+loadAll();
+setInterval(loadAll, 10000);
+</script>
+</body>
+</html>

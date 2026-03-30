@@ -1,0 +1,4817 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Samsung Galaxy A14",
+      "price": 1850000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d36ip9t2llnbileou1k0/original.jpg",
+      "rating": 4.6,
+      "reviews": 342,
+      "description": "6.6\" PLS ekran, 50MP asosiy kamera, 5000mAh batareya, 4/64GB xotira",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "2",
+      "title": "Samsung Galaxy A24",
+      "price": 2250000,
+      "category": "Smartfonlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/cvcm6l6i4n36ls3vi56g/original.jpg",
+      "rating": 4.7,
+      "reviews": 289,
+      "description": "Super AMOLED 6.5\" ekran, 90Hz, 50MP OIS kamera, 5000mAh batareya",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "3",
+      "title": "Samsung Galaxy A34",
+      "price": 2950000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/cvbv4i6i4n36ls3vaimg/original.jpg",
+      "rating": 4.7,
+      "reviews": 156,
+      "description": "IP67 suvga chidamli, 120Hz AMOLED, 48MP OIS, 5000mAh",
+      "color": "Kulrang",
+      "brand": "Samsung"
+    },
+    {
+      "id": "4",
+      "title": "Samsung Galaxy S21",
+      "price": 6200000,
+      "category": "Smartfonlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/cti3l3kopsf31vcqu96g/original.jpg",
+      "rating": 4.8,
+      "reviews": 412,
+      "description": "Flagman 2021, 108MP kamera, Exynos 2100, Dynamic AMOLED 2X",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "5",
+      "title": "Samsung Galaxy S23 Ultra",
+      "price": 12800000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/cufndpmi4n324lr7q1e0/original.jpg",
+      "rating": 5,
+      "reviews": 523,
+      "description": "200MP kamera, S-Pen, Snapdragon 8 Gen 2, 5000mAh",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "6",
+      "title": "iPhone 11 128GB",
+      "price": 6500000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/cunku75ht56sc95es3sg/original.jpg",
+      "rating": 4.9,
+      "reviews": 678,
+      "description": "A13 Bionic, 12MP dual kamera, Face ID, Liquid Retina",
+      "color": "Oq",
+      "brand": "Apple"
+    },
+    {
+      "id": "7",
+      "title": "iPhone 12",
+      "price": 7800000,
+      "category": "Smartfonlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/cso5n7bvgbkpg1nle6rg/original.jpg",
+      "rating": 4.8,
+      "reviews": 445,
+      "description": "Super Retina XDR OLED, 5G, MagSafe, A14 Bionic",
+      "color": "Qora",
+      "brand": "Apple"
+    },
+    {
+      "id": "8",
+      "title": "iPhone 13",
+      "price": 9500000,
+      "category": "Smartfonlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d44seeej76ohd6dvo7tg/original.jpg",
+      "rating": 5,
+      "reviews": 712,
+      "description": "A15 Bionic, Cinematic mode, 128GB xotira, OLED",
+      "color": "Ko'k",
+      "brand": "Apple"
+    },
+    {
+      "id": "9",
+      "title": "iPhone 14 Pro",
+      "price": 11500000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d0aaphuf4hvqhbr4ii10/t_product_540_high.jpg",
+      "rating": 5,
+      "reviews": 389,
+      "description": "Dynamic Island, 48MP kamera, Always-On Display, A16",
+      "color": "Qora",
+      "brand": "Apple"
+    },
+    {
+      "id": "10",
+      "title": "Xiaomi Poco X7 5G",
+      "price": 2100000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d2cumqd2lln261osglng/original.jpg",
+      "rating": 4.6,
+      "reviews": 267,
+      "description": "Snapdragon 7 series, 120Hz AMOLED, 67W tezkor zaryad",
+      "color": "Qora",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "11",
+      "title": "HONOR X9d 5G",
+      "price": 2400000,
+      "category": "Smartfonlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d4e0v4lv2sjnqk4hbt20/original.jpg",
+      "rating": 4.7,
+      "reviews": 198,
+      "description": "120Hz ekran, 108MP kamera, 66W fast charge, Magic UI",
+      "color": "Kulrang",
+      "brand": "HONOR"
+    },
+    {
+      "id": "12",
+      "title": "Honor X9C",
+      "price": 3600000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d3287k7iub35i07ku4j0/original.jpg",
+      "rating": 4.8,
+      "reviews": 124,
+      "description": "Snapdragon 6 Gen 1, 5100mAh batareya, HONOR dizayni",
+      "color": "Qora",
+      "brand": "HONOR"
+    },
+    {
+      "id": "13",
+      "title": "iPhone 17 Pro Max (kelajak modeli)",
+      "price": 8800000,
+      "category": "Smartfonlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d4onu8btqdhgicas57e0/original.jpg",
+      "rating": 4.9,
+      "reviews": 89,
+      "description": "A18 Pro chip, 48MP Fusion kamera, 8K video yozish",
+      "color": "Qora",
+      "brand": "Apple"
+    },
+    {
+      "id": "14",
+      "title": "Infinix Hot 30",
+      "price": 1700000,
+      "category": "Smartfonlar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d3p45db4eu2ogp30p400/original.jpg",
+      "rating": 4.5,
+      "reviews": 312,
+      "description": "Helio G88 protsessor, 90Hz ekran, 33W tezkor zaryad",
+      "color": "Qora",
+      "brand": "Infinix"
+    },
+    {
+      "id": "15",
+      "title": "Tecno Spark 20",
+      "price": 1650000,
+      "category": "Smartfonlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d3qu13r4eu2ogp317060/original.jpg",
+      "rating": 4.4,
+      "reviews": 278,
+      "description": "MediaTek Helio G85, 50MP kamera, 5000mAh batareya",
+      "color": "Ko'k",
+      "brand": "Tecno"
+    },
+    {
+      "id": "16",
+      "title": "HP Pavilion 15",
+      "price": 7200000,
+      "category": "Noutbuklar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d3a1m5d2lln52upuan20/original.jpg",
+      "rating": 4.6,
+      "reviews": 189,
+      "description": "Intel i5-1135G7, 8GB RAM, 512GB SSD, Full HD ekran",
+      "color": "Kulrang",
+      "brand": "HP"
+    },
+    {
+      "id": "17",
+      "title": "HP Victus Gaming",
+      "price": 9800000,
+      "category": "Noutbuklar",
+      "badge": "🔥 Gaming",
+      "image": "https://images.uzum.uz/d4tva18jsv1o95chv2f0/original.jpg",
+      "rating": 4.8,
+      "reviews": 145,
+      "description": "Ryzen 7, RTX 3050 Ti, 16GB RAM, 144Hz ekran",
+      "color": "Qora",
+      "brand": "HP"
+    },
+    {
+      "id": "18",
+      "title": "Lenovo IdeaPad 3",
+      "price": 5600000,
+      "category": "Noutbuklar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/cvaje2bvgbkm5ehk2gbg/original.jpg",
+      "rating": 4.5,
+      "reviews": 267,
+      "description": "Intel i3-1115G4, 8GB RAM, 256GB SSD, engil korpus",
+      "color": "Kulrang",
+      "brand": "Lenovo"
+    },
+    {
+      "id": "19",
+      "title": "Lenovo Legion 5",
+      "price": 11200000,
+      "category": "Noutbuklar",
+      "badge": "🔥 Gaming",
+      "image": "https://images.uzum.uz/d4gqfd5sp2tr82i63cr0/original.jpg",
+      "rating": 4.9,
+      "reviews": 98,
+      "description": "Ryzen 7 5800H, RTX 3060, 16GB RAM, RGB klaviatura",
+      "color": "Qora",
+      "brand": "Lenovo"
+    },
+    {
+      "id": "20",
+      "title": "MacBook Air M1",
+      "price": 10500000,
+      "category": "Noutbuklar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/ctd6uiniub3d1eolqjug/original.jpg",
+      "rating": 5,
+      "reviews": 456,
+      "description": "Apple M1 chip, 8GB RAM, 256GB SSD, 13.3\" Retina",
+      "color": "Kulrang",
+      "brand": "Apple"
+    },
+    {
+      "id": "21",
+      "title": "Asus TUF Gaming",
+      "price": 10400000,
+      "category": "Noutbuklar",
+      "badge": "🔥 Gaming",
+      "image": "https://images.uzum.uz/d1nqb1lsp2tm1pihubl0/original.jpg",
+      "rating": 4.8,
+      "reviews": 178,
+      "description": "Intel i7, RTX 3060, 16GB RAM, 144Hz IPS",
+      "color": "Qora",
+      "brand": "Asus"
+    },
+    {
+      "id": "22",
+      "title": "Acer Aspire 5",
+      "price": 6100000,
+      "category": "Noutbuklar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d56h3o3s2tab83s8apvg/original.jpg",
+      "rating": 4.6,
+      "reviews": 234,
+      "description": "AMD Ryzen 5, 8GB RAM, 512GB SSD, Full HD",
+      "color": "Kulrang",
+      "brand": "Acer"
+    },
+    {
+      "id": "23",
+      "title": "Dell Inspiron 15",
+      "price": 6400000,
+      "category": "Noutbuklar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d3t6p7tsp2tj49o6f9e0/original.jpg",
+      "rating": 4.5,
+      "reviews": 198,
+      "description": "Intel i5-1135G7, 8GB RAM, 256GB SSD + 1TB HDD",
+      "color": "Qora",
+      "brand": "Dell"
+    },
+    {
+      "id": "24",
+      "title": "AirPods Pro",
+      "price": 1850000,
+      "category": "Quloqchinlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d2jl5jviub35i07h5ahg/original.jpg",
+      "rating": 4.9,
+      "reviews": 892,
+      "description": "Active Noise Cancellation, Transparency mode, H1 chip, MagSafe",
+      "color": "Oq",
+      "brand": "Apple"
+    },
+    {
+      "id": "25",
+      "title": "AirPods 3",
+      "price": 1450000,
+      "category": "Quloqchinlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d4aa0ttsp2tr82i42tt0/original.jpg",
+      "rating": 4.8,
+      "reviews": 567,
+      "description": "Spatial audio, Adaptive EQ, 6 soat ish vaqti",
+      "color": "Oq",
+      "brand": "Apple"
+    },
+    {
+      "id": "26",
+      "title": "JBL Tune 510BT",
+      "price": 620000,
+      "category": "Quloqchinlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/ct6u886i4n3ehka1smd0/original.jpg",
+      "rating": 4.6,
+      "reviews": 1234,
+      "description": "Pure Bass Sound, 40 soat batareya, Bluetooth 5.0",
+      "color": "Qora",
+      "brand": "JBL"
+    },
+    {
+      "id": "27",
+      "title": "Sony WH-1000XM5",
+      "price": 3800000,
+      "category": "Quloqchinlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d48p6amj76ohd6e0s1rg/original.jpg",
+      "rating": 5,
+      "reviews": 345,
+      "description": "Industry leading noise canceling, 30 soat batareya, LDAC",
+      "color": "Qora",
+      "brand": "Sony"
+    },
+    {
+      "id": "28",
+      "title": "Redmi Buds 4",
+      "price": 520000,
+      "category": "Quloqchinlar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d1npp0lsp2tm1pihu33g/original.jpg",
+      "rating": 4.5,
+      "reviews": 678,
+      "description": "ANC, 30 soat ish vaqti, IP54 himoya, Bluetooth 5.2",
+      "color": "Oq",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "29",
+      "title": "Apple Watch SE",
+      "price": 3200000,
+      "category": "Soatlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/csgc0orvgbkl7nomdl60/original.jpg",
+      "rating": 4.8,
+      "reviews": 412,
+      "description": "Retina ekran, yurak urishi monitoringi, GPS, suvga chidamli",
+      "color": "Qora",
+      "brand": "Apple"
+    },
+    {
+      "id": "30",
+      "title": "Apple Watch Ultra",
+      "price": 7800000,
+      "category": "Soatlar",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/cs7dli34nkdhfdv4ta6g/original.jpg",
+      "rating": 5,
+      "reviews": 234,
+      "description": "Titanium korpus, 100m suvga chidamli, 36 soat batareya",
+      "color": "Qora",
+      "brand": "Apple"
+    },
+    {
+      "id": "31",
+      "title": "Xiaomi Mi Band 8",
+      "price": 520000,
+      "category": "Soatlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d0q8b8i7s4fo7mqb19gg/original.jpg",
+      "rating": 4.6,
+      "reviews": 987,
+      "description": "1.62\" AMOLED, 16 kun batareya, 150+ sport rejimi",
+      "color": "Qora",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "32",
+      "title": "Samsung Galaxy Watch 6",
+      "price": 2900000,
+      "category": "Soatlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/cvh8g4mi4n36ls40ojag/original.jpg",
+      "rating": 4.7,
+      "reviews": 378,
+      "description": "Super AMOLED, Wear OS, yurak urishi va uyqu monitoringi",
+      "color": "Kulrang",
+      "brand": "Samsung"
+    },
+    {
+      "id": "33",
+      "title": "PlayStation 5",
+      "price": 7800000,
+      "category": "Konsollar",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d564ck8jsv1neacr5r70/original.jpg",
+      "rating": 5,
+      "reviews": 567,
+      "description": "4K gaming, 825GB SSD, DualSense controller",
+      "color": "Oq",
+      "brand": "Sony"
+    },
+    {
+      "id": "34",
+      "title": "Xbox Series S",
+      "price": 4200000,
+      "category": "Konsollar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d2s1fhfiub35i07j8vpg/original.jpg",
+      "rating": 4.8,
+      "reviews": 456,
+      "description": "512GB SSD, 1440p gaming, Game Pass mos",
+      "color": "Oq",
+      "brand": "Microsoft"
+    },
+    {
+      "id": "35",
+      "title": "LG 43 Smart TV",
+      "price": 4800000,
+      "category": "Televizorlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d4c29m6j76onqt5j7sag/original.jpg",
+      "rating": 4.6,
+      "reviews": 234,
+      "description": "4K UHD, webOS, HDR10, Magic Remote",
+      "color": "Qora",
+      "brand": "LG"
+    },
+    {
+      "id": "36",
+      "title": "Samsung 55 QLED",
+      "price": 8900000,
+      "category": "Televizorlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/cv4k5gjvgbkm5ehict8g/original.jpg",
+      "rating": 4.9,
+      "reviews": 178,
+      "description": "QLED 4K, Quantum Processor, 120Hz, Tizen OS",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "37",
+      "title": "Canon EOS 2000D",
+      "price": 5600000,
+      "category": "Kameralar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d21n1sfiub3cuo9e0u8g/original.jpg",
+      "rating": 4.6,
+      "reviews": 312,
+      "description": "24.1MP APS-C, Full HD video, Wi-Fi, kit ob'ektiv",
+      "color": "Qora",
+      "brand": "Canon"
+    },
+    {
+      "id": "38",
+      "title": "GoPro Hero 11",
+      "price": 4800000,
+      "category": "Kameralar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d0s9hjgn274j5scp1bvg/original.jpg",
+      "rating": 4.9,
+      "reviews": 198,
+      "description": "5.3K video, HyperSmooth 5.0, suvga chidamli",
+      "color": "Qora",
+      "brand": "GoPro"
+    },
+    {
+      "id": "39",
+      "title": "Xiaomi Powerbank 20000mAh",
+      "price": 420000,
+      "category": "Aksessuarlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d2disbt2lln261osm9e0/original.jpg",
+      "rating": 4.6,
+      "reviews": 1456,
+      "description": "18W tezkor zaryad, 2 USB chiqish, LED indikator",
+      "color": "Oq",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "40",
+      "title": "USB-C tezkor zaryadlovchi",
+      "price": 180000,
+      "category": "Aksessuarlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/cqbs6ivfrr885gh2eqp0/original.jpg",
+      "rating": 4.5,
+      "reviews": 789,
+      "description": "65W GaN texnologiya, PD 3.0, kompakt dizayn",
+      "color": "Oq",
+      "brand": "Anker"
+    },
+    {
+      "id": "41",
+      "title": "Wireless Charger",
+      "price": 250000,
+      "category": "Aksessuarlar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d4s28pbtqdhua1ura5h0/original.jpg",
+      "rating": 4.4,
+      "reviews": 567,
+      "description": "15W Qi simsiz zaryad, LED indikator, iPhone/Android mos",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "42",
+      "title": "Bluetooth Speaker JBL",
+      "price": 750000,
+      "category": "Audio",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/cviho4ei4n36ls414l20/original.jpg",
+      "rating": 4.7,
+      "reviews": 890,
+      "description": "JBL Pro Sound, 20 soat batareya, IP67 suvga chidamli",
+      "color": "Qora",
+      "brand": "JBL"
+    },
+    {
+      "id": "43",
+      "title": "Smart Router TP-Link",
+      "price": 520000,
+      "category": "Internet",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d2lgf6l2llnd6juisoig/original.jpg",
+      "rating": 4.6,
+      "reviews": 678,
+      "description": "Wi-Fi 6, AX1800, MU-MIMO, 4 antenna",
+      "color": "Qora",
+      "brand": "TP-Link"
+    },
+    {
+      "id": "44",
+      "title": "Monitor Samsung 24\"",
+      "price": 2100000,
+      "category": "Monitorlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d4okupseevj8q4jg7s10/original.jpg",
+      "rating": 4.6,
+      "reviews": 456,
+      "description": "Full HD IPS, 75Hz, FreeSync, ultra yupqa ramka",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "45",
+      "title": "Monitor LG 27\"",
+      "price": 2850000,
+      "category": "Monitorlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d1no5809oh61u9a401u0/original.jpg",
+      "rating": 4.8,
+      "reviews": 312,
+      "description": "QHD IPS, 144Hz, HDR10, gaming rejimlari",
+      "color": "Qora",
+      "brand": "LG"
+    },
+    {
+      "id": "46",
+      "title": "Klaviatura Mechanical RGB",
+      "price": 480000,
+      "category": "Kompyuter",
+      "badge": "🔥 Gaming",
+      "image": "https://images.uzum.uz/d557oa8jsv1neacqs63g/original.jpg",
+      "rating": 4.6,
+      "reviews": 567,
+      "description": "Blue switch, RGB yoritma, anti-ghosting, aluminiy korpus",
+      "color": "Qora",
+      "brand": "Redragon"
+    },
+    {
+      "id": "47",
+      "title": "Gaming Mouse",
+      "price": 260000,
+      "category": "Kompyuter",
+      "badge": "🔥 Gaming",
+      "image": "https://images.uzum.uz/csqs8nr4nkdilc6al2d0/original.jpg",
+      "rating": 4.5,
+      "reviews": 789,
+      "description": "16000 DPI, RGB, 8 dasturlashtiriladigan tugma",
+      "color": "Qora",
+      "brand": "Logitech"
+    },
+    {
+      "id": "48",
+      "title": "Web Kamera Full HD",
+      "price": 390000,
+      "category": "Kompyuter",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/cun3djs5j42bjc4e6j50/original.jpg",
+      "rating": 4.4,
+      "reviews": 678,
+      "description": "1080p 30fps, avtofokus, mikrofon, privacy cover",
+      "color": "Qora",
+      "brand": "Logitech"
+    },
+    {
+      "id": "49",
+      "title": "Printer HP Laser",
+      "price": 3200000,
+      "category": "Ofis",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d4t69hbtqdhua1urlkug/original.jpg",
+      "rating": 4.7,
+      "reviews": 234,
+      "description": "Laser rangli, Wi-Fi, duplex chop etish, 28 ppm",
+      "color": "Oq",
+      "brand": "HP"
+    },
+    {
+      "id": "50",
+      "title": "Scanner Canon",
+      "price": 1800000,
+      "category": "Ofis",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/cucrvddht56ksubg81ug/original.jpg",
+      "rating": 4.5,
+      "reviews": 189,
+      "description": "Flatbed, 4800dpi, avtomatik hujjat oziqlantirgich",
+      "color": "Oq",
+      "brand": "Canon"
+    },
+    {
+      "id": "51",
+      "title": "Smart Lamp WiFi",
+      "price": 320000,
+      "category": "Smart Home",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d2okes34eu2h0tmphb60/original.jpg",
+      "rating": 4.4,
+      "reviews": 567,
+      "description": "16 million rang, ovozli boshqaruv, Alexa/Google Home mos",
+      "color": "Oq",
+      "brand": "Philips Hue"
+    },
+    {
+      "id": "52",
+      "title": "Robot Changyutgich",
+      "price": 4200000,
+      "category": "Smart Home",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d3826kr4eu2s0bgj3m0g/original.jpg",
+      "rating": 4.8,
+      "reviews": 412,
+      "description": "LIDAR navigatsiya, 4000Pa so‘rish, avto tozalash",
+      "color": "Qora",
+      "brand": "Roborock"
+    },
+    {
+      "id": "53",
+      "title": "Elektr Choynak Xiaomi",
+      "price": 520000,
+      "category": "Maishiy",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/cucclodht56ksubg42pg/original.jpg",
+      "rating": 4.6,
+      "reviews": 890,
+      "description": "1.5L, 1800W, haroratni saqlash, ichki yoritma",
+      "color": "Oq",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "54",
+      "title": "Mikroto‘lqinli Pech LG",
+      "price": 2100000,
+      "category": "Maishiy",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d4t9h6rs2ta3qj5jt7rg/original.jpg",
+      "rating": 4.5,
+      "reviews": 456,
+      "description": "25L, grill funksiyasi, Smart Inverter texnologiya",
+      "color": "Kulrang",
+      "brand": "LG"
+    },
+    {
+      "id": "55",
+      "title": "Elektr Dazmol Philips",
+      "price": 850000,
+      "category": "Maishiy",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d1r15bfnrko5rk1casng/original.jpg",
+      "rating": 4.6,
+      "reviews": 678,
+      "description": "SteamGlide taglik, 2600W, avto o‘chirish",
+      "color": "Ko'k",
+      "brand": "Philips"
+    },
+    {
+      "id": "56",
+      "title": "Konditsioner Artel",
+      "price": 6800000,
+      "category": "Maishiy",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d1eh46a1146jmb900v5g/original.jpg",
+      "rating": 4.7,
+      "reviews": 234,
+      "description": "Inverter, 18000 BTU, A++ energiya tejamkorligi",
+      "color": "Oq",
+      "brand": "Artel"
+    },
+    {
+      "id": "57",
+      "title": "Smart Door Lock",
+      "price": 2500000,
+      "category": "Smart Home",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d08to0mf4hvqhbr47sj0/original.jpg",
+      "rating": 4.5,
+      "reviews": 312,
+      "description": "Barmoq izi, parol, kartochka, mobil ilova",
+      "color": "Qora",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "58",
+      "title": "IP Kamera WiFi",
+      "price": 720000,
+      "category": "Xavfsizlik",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d1j7bbuojia34bc0b6sg/original.jpg",
+      "rating": 4.6,
+      "reviews": 567,
+      "description": "1080p, kecha ko‘rish, harakat sensori, bulutli saqlash",
+      "color": "Oq",
+      "brand": "TP-Link"
+    },
+    {
+      "id": "59",
+      "title": "Signalizatsiya Smart",
+      "price": 1800000,
+      "category": "Xavfsizlik",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d32g9c7iub35i07kuotg/original.jpg",
+      "rating": 4.7,
+      "reviews": 234,
+      "description": "Wi-Fi, sensorlar to‘plami, mobil bildirishnoma",
+      "color": "Oq",
+      "brand": "Ajax"
+    },
+    {
+      "id": "60",
+      "title": "GPS Tracker",
+      "price": 420000,
+      "category": "Avto Elektronika",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d3u9frej76ol453ciji0/original.jpg",
+      "rating": 4.5,
+      "reviews": 456,
+      "description": "Real-time kuzatuv, geo-fence, mobil ilova",
+      "color": "Qora",
+      "brand": "Teltonika"
+    },
+    {
+      "id": "61",
+      "title": "Avto Video Registrator",
+      "price": 850000,
+      "category": "Avto Elektronika",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d4gpnutv2sjnqk4iae80/original.jpg",
+      "rating": 4.6,
+      "reviews": 789,
+      "description": "4K UHD, kecha ko‘rish, GPS, parking mode",
+      "color": "Qora",
+      "brand": "70mai"
+    },
+    {
+      "id": "62",
+      "title": "Avto Multimedia Android",
+      "price": 3200000,
+      "category": "Avto Elektronika",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d4s78vgjsv1o95chcii0/original.jpg",
+      "rating": 4.8,
+      "reviews": 312,
+      "description": "Android 11, 9\" ekran, CarPlay/Android Auto, 4G",
+      "color": "Qora",
+      "brand": "Teyes"
+    },
+    {
+      "id": "63",
+      "title": "Gamepad Wireless",
+      "price": 420000,
+      "category": "O‘yin",
+      "badge": "🔥 Gaming",
+      "image": "https://images.uzum.uz/d18f208n274lpu39phtg/original.jpg",
+      "rating": 4.6,
+      "reviews": 567,
+      "description": "Bluetooth, vibration, PS/PC/Android mos",
+      "color": "Qora",
+      "brand": "Sony"
+    },
+    {
+      "id": "64",
+      "title": "VR Glasses",
+      "price": 980000,
+      "category": "O‘yin",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d1s9jvl4b5nd70hgdes0/original.jpg",
+      "rating": 4.5,
+      "reviews": 234,
+      "description": "Standalone, 4K ekran, 256GB xotira",
+      "color": "Oq",
+      "brand": "Meta"
+    },
+    {
+      "id": "65",
+      "title": "External HDD 1TB",
+      "price": 980000,
+      "category": "Xotira",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d3a1lutr1spqpknjev60/original.jpg",
+      "rating": 4.6,
+      "reviews": 678,
+      "description": "USB 3.0, shockproof, avto backup",
+      "color": "Qora",
+      "brand": "WD"
+    },
+    {
+      "id": "66",
+      "title": "SSD 512GB",
+      "price": 850000,
+      "category": "Xotira",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d2lllmviub35i07hlc0g/original.jpg",
+      "rating": 4.8,
+      "reviews": 456,
+      "description": "NVMe PCIe 4.0, 7000MB/s o‘qish",
+      "color": "Qora",
+      "brand": "Samsung"
+    },
+    {
+      "id": "67",
+      "title": "USB Flash 64GB",
+      "price": 120000,
+      "category": "Xotira",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d1amik0n274lpu3ac540/original.jpg",
+      "rating": 4.4,
+      "reviews": 890,
+      "description": "USB 3.2, 130MB/s, metall korpus",
+      "color": "Kulrang",
+      "brand": "SanDisk"
+    },
+    {
+      "id": "68",
+      "title": "Smart Scale",
+      "price": 520000,
+      "category": "Sog‘liq",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d3ia06gqponsaett9qkg/original.jpg",
+      "rating": 4.5,
+      "reviews": 567,
+      "description": "BMI, yog‘ foizi, mushak massasi o‘lchash",
+      "color": "Oq",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "69",
+      "title": "Elektr Tish Cho‘tkasi",
+      "price": 780000,
+      "category": "Sog‘liq",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d467nflv2sjo4rvgq7u0/original.jpg",
+      "rating": 4.6,
+      "reviews": 789,
+      "description": "Sonic texnologiya, 4 rejim, 30 kun batareya",
+      "color": "Oq",
+      "brand": "Oral-B"
+    },
+    {
+      "id": "70",
+      "title": "Massajer Elektr",
+      "price": 950000,
+      "category": "Sog‘liq",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d486r2dsp2tr82i3dtkg/original.jpg",
+      "rating": 4.5,
+      "reviews": 456,
+      "description": "Bo‘yin va yelka uchun, 6 boshliq, issiq kompress",
+      "color": "Qora",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "71",
+      "title": "Elektr Skuter",
+      "price": 6800000,
+      "category": "Transport",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d3t3svej76ol453c8oeg/original.jpg",
+      "rating": 4.8,
+      "reviews": 312,
+      "description": "500W motor, 40km masofa, 25km/h tezlik",
+      "color": "Qora",
+      "brand": "Ninebot"
+    },
+    {
+      "id": "72",
+      "title": "Elektr Velosiped",
+      "price": 12500000,
+      "category": "Transport",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d3robnuj76ovgfnulchg/original.jpg",
+      "rating": 4.9,
+      "reviews": 178,
+      "description": "750W motor, 80km masofa, fat tire, full suspension",
+      "color": "Qora",
+      "brand": "Super73"
+    },
+    {
+      "id": "73",
+      "title": "Power Inverter 220V",
+      "price": 620000,
+      "category": "Avto Elektronika",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d2ep2qniub3brtualum0/original.jpg",
+      "rating": 4.5,
+      "reviews": 567,
+      "description": "1500W, 12V dan 220V, pure sine wave",
+      "color": "Qora",
+      "brand": "Bestek"
+    },
+    {
+      "id": "74",
+      "title": "Smart Projector",
+      "price": 4200000,
+      "category": "Proyektorlar",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d338m6fiub35i07l4ueg/original.jpg",
+      "rating": 4.8,
+      "reviews": 234,
+      "description": "4K Android, 3000 lumens, Wi-Fi, Bluetooth",
+      "color": "Oq",
+      "brand": "XGIMI"
+    },
+    {
+      "id": "75",
+      "title": "Mini Projector",
+      "price": 1850000,
+      "category": "Proyektorlar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d25iv5b4eu2ndi3qr0a0/original.jpg",
+      "rating": 4.6,
+      "reviews": 456,
+      "description": "1080p, portativ, 200\" proyeksiya, batareya bilan",
+      "color": "Oq",
+      "brand": "Wanbo"
+    },
+    {
+      "id": "76",
+      "title": "Smartfon Shtativ",
+      "price": 180000,
+      "category": "Aksessuarlar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/cu55ctlht56ksubdv8j0/original.jpg",
+      "rating": 4.4,
+      "reviews": 789,
+      "description": "360° aylanuvchi, bluetooth pult, 1.7m balandlik",
+      "color": "Qora",
+      "brand": "Ulanzi"
+    },
+    {
+      "id": "77",
+      "title": "Ring Light",
+      "price": 420000,
+      "category": "Aksessuarlar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d2gufc34eu2v4hbui1jg/original.jpg",
+      "rating": 4.6,
+      "reviews": 567,
+      "description": "18\" 55W, 3 rang harorati, shtativ bilan",
+      "color": "Qora",
+      "brand": "Neewer"
+    },
+    {
+      "id": "78",
+      "title": "Smartfon Gimbal",
+      "price": 980000,
+      "category": "Aksessuarlar",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d4a37t5v2sjo4rvhtlp0/original.jpg",
+      "rating": 4.7,
+      "reviews": 312,
+      "description": "3 o‘qli stabilizator, AI tracking, 12 soat batareya",
+      "color": "Qora",
+      "brand": "DJI"
+    },
+    {
+      "id": "79",
+      "title": "Elektr Generator Mini",
+      "price": 5200000,
+      "category": "Energiya",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/cp63nlvfrr80f2gm4ftg/original.jpg",
+      "rating": 4.6,
+      "reviews": 234,
+      "description": "2000W, inverter, soket benzinli",
+      "color": "Qora",
+      "brand": "Honda"
+    },
+    {
+      "id": "80",
+      "title": "Quyosh Paneli 100W",
+      "price": 1850000,
+      "category": "Energiya",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d4c1m06j76onqt5j7llg/original.jpg",
+      "rating": 4.5,
+      "reviews": 178,
+      "description": "Portativ, buklanadigan, USB chiqishlar bilan",
+      "color": "Qora",
+      "brand": "Jackery"
+    },
+    {
+      "id": "81",
+      "title": "UPS 1000VA",
+      "price": 2400000,
+      "category": "Energiya",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d1t3pjd2llnbjcoeol6g/original.jpg",
+      "rating": 4.6,
+      "reviews": 456,
+      "description": "Line-interactive, LCD ekran, 8 chiqish",
+      "color": "Qora",
+      "brand": "APC"
+    },
+    {
+      "id": "82",
+      "title": "Smart Rozetka WiFi",
+      "price": 180000,
+      "category": "Smart Home",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/cvjotf5pb7f9qcnk5ac0/original.jpg",
+      "rating": 4.4,
+      "reviews": 789,
+      "description": "Energiya monitoringi, ovozli boshqaruv, timer",
+      "color": "Oq",
+      "brand": "TP-Link"
+    },
+    {
+      "id": "83",
+      "title": "Smart Sensor Harakat",
+      "price": 220000,
+      "category": "Smart Home",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d4eu4kmj76ooegrlu0ig/original.jpg",
+      "rating": 4.5,
+      "reviews": 567,
+      "description": "Zigbee, batareya 2 yil ishlaydi, 7m masofa",
+      "color": "Oq",
+      "brand": "Aqara"
+    },
+    {
+      "id": "84",
+      "title": "Smart Termometr",
+      "price": 320000,
+      "category": "Smart Home",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d46rt5lsp2tr82i31ufg/original.jpg",
+      "rating": 4.5,
+      "reviews": 456,
+      "description": "Namlik va harorat o‘lchagich, LCD ekran, ilova bilan",
+      "color": "Oq",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "85",
+      "title": "Elektr Isitgich",
+      "price": 780000,
+      "category": "Maishiy",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d4j7p46j76oneqamnss0/original.jpg",
+      "rating": 4.4,
+      "reviews": 678,
+      "description": "2000W, keramik, avto o‘chirish, masofadan boshqaruv",
+      "color": "Oq",
+      "brand": "Delonghi"
+    },
+    {
+      "id": "86",
+      "title": "Havo Tozalagich",
+      "price": 3500000,
+      "category": "Maishiy",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d5745l8jsv1neacrdf6g/original.jpg",
+      "rating": 4.7,
+      "reviews": 312,
+      "description": "HEPA filter, 60m² uchun, PM2.5 sensor, smart rejim",
+      "color": "Oq",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "87",
+      "title": "Elektr Ventilyator",
+      "price": 520000,
+      "category": "Maishiy",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/cq9qc5sqvss6ad8i2sog/original.jpg",
+      "rating": 4.5,
+      "reviews": 567,
+      "description": "Stol usti, 3 tezlik, USB zaryad, sokin ish",
+      "color": "Oq",
+      "brand": "Xiaomi"
+    },
+    {
+      "id": "88",
+      "title": "Smart Kofe Mashina",
+      "price": 7800000,
+      "category": "Maishiy",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d42rakdv2sjj05osjgi0/original.jpg",
+      "rating": 4.8,
+      "reviews": 234,
+      "description": "Avtomatik, 19 bar bosim, sut ko‘piklantirgich",
+      "color": "Qora",
+      "brand": "Delonghi"
+    },
+    {
+      "id": "89",
+      "title": "Elektr Go‘sht Maydalagich",
+      "price": 1250000,
+      "category": "Maishiy",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d56e2ibtqdhjp1vcfoqg/original.jpg",
+      "rating": 4.5,
+      "reviews": 456,
+      "description": "2000W, reverse funksiya, 3 diskli",
+      "color": "Oq",
+      "brand": "Bosch"
+    },
+    {
+      "id": "90",
+      "title": "Blender Philips",
+      "price": 850000,
+      "category": "Maishiy",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d2cvb2l2lln261osgus0/original.jpg",
+      "rating": 4.6,
+      "reviews": 789,
+      "description": "800W, 2L shisha idish, ice crush funksiyasi",
+      "color": "Oq",
+      "brand": "Philips"
+    },
+    {
+      "id": "91",
+      "title": "Smart Baby Monitor",
+      "price": 2200000,
+      "category": "Xavfsizlik",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/cqq81asqvsse8lev36g0/original.jpg",
+      "rating": 4.6,
+      "reviews": 312,
+      "description": "1080p, kecha ko‘rish, ikki tomonlama audio, harorat sensor",
+      "color": "Oq",
+      "brand": "Vava"
+    },
+    {
+      "id": "92",
+      "title": "Metall Detektor",
+      "price": 4200000,
+      "category": "Maxsus",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/d1d6svon274lpu3ass7g/original.jpg",
+      "rating": 4.7,
+      "reviews": 178,
+      "description": "Professional, 5m chuqurlik, suvga chidamli",
+      "color": "Qora",
+      "brand": "Minelab"
+    },
+    {
+      "id": "93",
+      "title": "Elektr Burg‘u",
+      "price": 980000,
+      "category": "Asboblar",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/cuhorfui4n324lr8ebq0/original.jpg",
+      "rating": 4.6,
+      "reviews": 567,
+      "description": "18V, brushless motor, 2 batareya, 60Nm moment",
+      "color": "Qora",
+      "brand": "Makita"
+    },
+    {
+      "id": "94",
+      "title": "Lazer O‘lchagich",
+      "price": 520000,
+      "category": "Asboblar",
+      "badge": "🔥 Yangi",
+      "image": "https://images.uzum.uz/d592nqgjsv1neacrsllg/original.jpg",
+      "rating": 4.5,
+      "reviews": 456,
+      "description": "100m masofa, bluetooth, ilova bilan",
+      "color": "Qora",
+      "brand": "Bosch"
+    },
+    {
+      "id": "95",
+      "title": "Multimetr Raqamli",
+      "price": 320000,
+      "category": "Asboblar",
+      "badge": "💸 Aksiya",
+      "image": "https://images.uzum.uz/d34hirr4eu2up0aulq10/original.jpg",
+      "rating": 4.4,
+      "reviews": 789,
+      "description": "True RMS, avto range, NCV, backlight",
+      "color": "Qora",
+      "brand": "UNI-T"
+    },
+    {
+      "id": "96",
+      "title": "Payvandlash Aparati",
+      "price": 3800000,
+      "category": "Asboblar",
+      "badge": "🔥 Top",
+      "image": "https://images.uzum.uz/d463n55v2sjo4rvgobvg/original.jpg",
+      "rating": 4.7,
+      "reviews": 234,
+      "description": "Inverter MMA, 200A, digital ekran, IGBT",
+      "color": "Qora",
+      "brand": "Resanta"
+    },
+    {
+      "id": "97",
+      "title": "Smartfon Sovutgich",
+      "price": 260000,
+      "category": "Aksessuarlar",
+      "badge": "🔥 Gaming",
+      "image": "https://images.uzum.uz/d2bkbhniub3csu9vrso0/original.jpg",
+      "rating": 4.5,
+      "reviews": 567,
+      "description": "RGB yoritma, magnitli, PUBG/Free Fire uchun",
+      "color": "Qora",
+      "brand": "Black Shark"
+    },
+    {
+      "id": "98",
+      "title": "Game Capture Card",
+      "price": 780000,
+      "category": "O‘yin",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/cvtnpvlpb7fbmqmnoh0g/original.jpg",
+      "rating": 4.6,
+      "reviews": 312,
+      "description": "4K 60fps passthrough, 1080p 120fps yozish",
+      "color": "Qora",
+      "brand": "Elgato"
+    },
+    {
+      "id": "99",
+      "title": "Streaming Mikrofon",
+      "price": 980000,
+      "category": "Audio",
+      "badge": "🔥 Hit",
+      "image": "https://images.uzum.uz/d5ae91gjsv1neacs6ubg/original.jpg",
+      "rating": 4.7,
+      "reviews": 456,
+      "description": "USB condenser, RGB, pop filter bilan",
+      "color": "Qora",
+      "brand": "HyperX"
+    },
+    {
+      "id": "100",
+      "title": "Smart Speaker Alexa",
+      "price": 1250000,
+      "category": "Audio",
+      "badge": "⭐ Premium",
+      "image": "https://images.uzum.uz/ctv62olht56ksubc9qf0/original.jpg",
+      "rating": 4.8,
+      "reviews": 678,
+      "description": "Amazon Alexa, 360° ovoz, Zigbee hub, Wi-Fi",
+      "color": "Qora",
+      "brand": "Amazon"
+    }
+  ],
+  "promocodes": {
+    "UZUM10": 10,
+    "SALE20": 20,
+    "BIG50": 50,
+    "FREE100": 100
+  },
+  "kiyim": [
+    {
+      "id": "1",
+      "title": "Erkaklar paltosi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "qish"
+      ],
+      "age": "30-60 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "jun",
+      "brend": "Zara",
+      "color": "Qora",
+      "price": 980000,
+      "oldprice": 1100000,
+      "img": [
+        "https://images.uzum.uz/d51uoc3tqdhua1ut9hk0/original.jpg",
+        "https://images.uzum.uz/d51uoc3tqdhua1ut9hjg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun issiq palto ishlab chiqarilgan. Jun mato sovuqdan himoya qiladi. Klassik dizayn. Rasmiy va kundalik kiyimga mos. Uzoq xizmat qiladi.",
+      "durability": "Yuqori",
+      "country": "Italiya"
+    },
+    {
+      "id": "2",
+      "title": "Erkaklar klassik shim",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "25-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "paxta",
+      "brend": "Hugo Boss",
+      "color": "Kulrang",
+      "price": 520000,
+      "oldprice": 600000,
+      "img": [
+        "https://images.uzum.uz/d28rtufiub3br3213f7g/original.jpg",
+        "https://images.uzum.uz/d28rtuj4eu2ndi3rl510/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun klassik shim ishlab chiqarilgan. Paxta mato qulay. Ofis uchun mos. Dizayni sodda. Rangini saqlaydi.",
+      "durability": "Yuqori",
+      "country": "Germaniya"
+    },
+    {
+      "id": "3",
+      "title": "Erkaklar sport kostyumi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Nike",
+      "color": "Kulrang",
+      "price": 690000,
+      "oldprice": 780000,
+      "img": [
+        "https://images.uzum.uz/cvas3fui4n36ls3v2130/original.jpg",
+        "https://images.uzum.uz/cvs12gui4n37npao33v0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport kostyumi ishlab chiqarilgan. Harakatda qulay. Mashg‘ulotlar uchun mos. Matosi nafas oladi. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "4",
+      "title": "Erkaklar futbolkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Adidas",
+      "color": "Oq",
+      "price": 210000,
+      "oldprice": 260000,
+      "img": [
+        "https://images.uzum.uz/d235bej4eu2ublqhggk0/original.jpg",
+        "https://images.uzum.uz/d235bej4eu2ublqhggk0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yengil futbolka ishlab chiqarilgan. Paxta mato qulay. Issiq kunlar uchun mos. Harakatni cheklamaydi. Rangini saqlaydi.",
+      "durability": "Yuqori",
+      "country": "Bangladesh"
+    },
+    {
+      "id": "5",
+      "title": "Erkaklar sviteri",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "qish"
+      ],
+      "age": "25-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "jun",
+      "brend": "Tommy Hilfiger",
+      "color": "Ko‘k",
+      "price": 620000,
+      "oldprice": 700000,
+      "img": [
+        "https://images.uzum.uz/d47fg1mj76ohd6e0gpr0/original.jpg",
+        "https://images.uzum.uz/d47fg5dv2sjo4rvh5j5g/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun issiq sviter ishlab chiqarilgan. Jun mato sovuqdan himoya qiladi. Juda qulay. Kundalik kiyishga mos. Chidamli.",
+      "durability": "Yuqori",
+      "country": "AQSh"
+    },
+    {
+      "id": "6",
+      "title": "Erkaklar nimcha",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz"
+      ],
+      "age": "25-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "sintetik",
+      "brend": "Pull&Bear",
+      "color": "To‘q ko‘k",
+      "price": 430000,
+      "oldprice": 490000,
+      "img": [
+        "https://images.uzum.uz/d30i1nj4eu2hs07sgctg/original.jpg",
+        "https://images.uzum.uz/d30i1qniub35i07kcvqg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yengil nimcha ishlab chiqarilgan. Shamoldan himoya qiladi. Juda qulay. Kundalik kiyishga mos. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Xitoy"
+    },
+    {
+      "id": "7",
+      "title": "Erkaklar kostyumi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "30-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "jun",
+      "brend": "Armani",
+      "color": "Oq",
+      "price": 1850000,
+      "oldprice": 2100000,
+      "img": [
+        "https://images.uzum.uz/d254j1l2lln1ps3c3ev0/original.jpg",
+        "https://images.uzum.uz/d254j1l2lln1ps3c3ev0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun rasmiy kostyum ishlab chiqarilgan. Jun mato yuqori sifatli. Ofis va tadbirlar uchun mos. Juda nafis. Uzoq xizmat qiladi.",
+      "durability": "Yuqori",
+      "country": "Italiya"
+    },
+    {
+      "id": "8",
+      "title": "Erkaklar klassik ko‘ylagi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "25-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "paxta",
+      "brend": "Pierre Cardin",
+      "color": "Oq",
+      "price": 420000,
+      "oldprice": 480000,
+      "img": [
+        "https://images.uzum.uz/d2qu4sl2llnd6juk9990/original.jpg",
+        "https://images.uzum.uz/d2qu4s7iub35i07j05b0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun klassik ko‘ylak ishlab chiqarilgan. Paxta mato qulay. Rasmiy va kundalik kiyimga mos. Dizayni sodda. Rangini saqlaydi.",
+      "durability": "Yuqori",
+      "country": "Fransiya"
+    },
+    {
+      "id": "9",
+      "title": "Erkaklar jinsi shim",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "18-45 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "denim",
+      "brend": "Levi's",
+      "color": "Ko‘k",
+      "price": 560000,
+      "oldprice": 620000,
+      "img": [
+        "https://images.uzum.uz/d4c9fatsp2tr82i4l9d0/original.jpg",
+        "https://images.uzum.uz/d4c9h0dsp2tr82i4l9sg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sifatli jinsi shim ishlab chiqarilgan. Matosi mustahkam. Kundalik kiyishga mos. Harakatni cheklamaydi. Rangini yo‘qotmaydi.",
+      "durability": "Yuqori",
+      "country": "AQSh"
+    },
+    {
+      "id": "10",
+      "title": "Erkaklar polo futbolkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Lacoste",
+      "color": "Yashil",
+      "price": 380000,
+      "oldprice": 450000,
+      "img": [
+        "https://images.uzum.uz/cuqs9c3vgbkm5ehfos10/original.jpg",
+        "https://images.uzum.uz/d16imq27s4fup349tqj0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun polo futbolka ishlab chiqarilgan. Paxta mato nafas oladi. Issiq kunlar uchun qulay. Sport va kundalik uslubga mos. Juda yengil.",
+      "durability": "Yuqori",
+      "country": "Fransiya"
+    },
+    {
+      "id": "11",
+      "title": "Erkaklar kapyushonli kurtkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "qish"
+      ],
+      "age": "20-45 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "sintetik",
+      "brend": "Columbia",
+      "color": "Qora",
+      "price": 890000,
+      "oldprice": 980000,
+      "img": [
+        "https://images.uzum.uz/d3haesbq345ij963smfg/original.jpg",
+        "https://images.uzum.uz/d3n2pvrs2taaphfmnj9g/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun issiq kurtka ishlab chiqarilgan. Shamol va sovuqdan himoya qiladi. Kapyushonli dizayn. Juda qulay. Kundalik kiyishga mos.",
+      "durability": "Yuqori",
+      "country": "Kanada"
+    },
+    {
+      "id": "12",
+      "title": "Erkaklar jileti",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz"
+      ],
+      "age": "25-50 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "sintetik",
+      "brend": "Zara",
+      "color": "Kulrang",
+      "price": 410000,
+      "oldprice": 470000,
+      "img": [
+        "https://images.uzum.uz/csf4uclpq3ghb2qlb73g/original.jpg",
+        "https://images.uzum.uz/csf4ucj4nkdhfdv6vt4g/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yengil jilet ishlab chiqarilgan. Shamoldan himoya qiladi. Juda qulay. Kundalik kiyimga mos. Mustahkam tikilgan.",
+      "durability": "Yuqori",
+      "country": "Turkiya"
+    },
+    {
+      "id": "13",
+      "title": "Erkaklar kardigani",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "30-60 yosh",
+      "sizes": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "jun",
+      "brend": "Massimo Dutti",
+      "color": "To‘q ko‘k",
+      "price": 640000,
+      "oldprice": 720000,
+      "img": [
+        "https://images.uzum.uz/d44rl06j76ohd6dvnsqg/original.jpg",
+        "https://images.uzum.uz/d43bh2tsp2tj49o85es0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun klassik kardigan ishlab chiqarilgan. Jun mato issiqlik beradi. Juda qulay. Ofis va kundalik kiyimga mos. Chidamli.",
+      "durability": "Yuqori",
+      "country": "Ispaniya"
+    },
+    {
+      "id": "14",
+      "title": "Erkaklar sport shim",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Adidas",
+      "color": "Qora",
+      "price": 450000,
+      "oldprice": 520000,
+      "img": [
+        "https://images.uzum.uz/d3j1heg9oh6fcdj2r810/original.jpg",
+        "https://images.uzum.uz/d3j1heg9oh6fcdj2r81g/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport shim ishlab chiqarilgan. Harakatni cheklamaydi. Mashg‘ulotlar uchun mos. Juda qulay. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "15",
+      "title": "Erkaklar klassik kostyumi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "30-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "jun",
+      "brend": "Hugo Boss",
+      "color": "To‘q kulrang",
+      "price": 1950000,
+      "oldprice": 2200000,
+      "img": [
+        "https://images.uzum.uz/cvalmctpb7f9qcnhmd50/original.jpg",
+        "https://images.uzum.uz/cvalmlrvgbkm5ehk3je0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun rasmiy kostyum ishlab chiqarilgan. Jun mato yuqori sifatli. Tadbir va ofislar uchun mos. Nafis dizayn. Uzoq xizmat qiladi.",
+      "durability": "Yuqori",
+      "country": "Germaniya"
+    },
+    {
+      "id": "16",
+      "title": "Erkaklar sviteri",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "qish"
+      ],
+      "age": "25-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "jun",
+      "brend": "Tom Tailor",
+      "color": "Bej",
+      "price": 580000,
+      "oldprice": 650000,
+      "img": [
+        "https://images.uzum.uz/d3s8fp5v2sjj05oqnlsg/original.jpg",
+        "https://images.uzum.uz/cscb34lpq3ghb2qkhf9g/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun issiq sviter ishlab chiqarilgan. Jun mato sovuqdan himoya qiladi. Juda qulay. Kundalik kiyishga mos. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Germaniya"
+    },
+    {
+      "id": "17",
+      "title": "Erkaklar kurtkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz"
+      ],
+      "age": "20-45 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "sintetik",
+      "brend": "Bershka",
+      "color": "Yashil",
+      "price": 720000,
+      "oldprice": 820000,
+      "img": [
+        "https://images.uzum.uz/cs6ce8ufh2vj1qtk94k0/original.jpg",
+        "https://images.uzum.uz/cs6ce97frr8f0ihurid0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun zamonaviy kurtka ishlab chiqarilgan. Shamoldan himoya qiladi. Juda yengil. Kundalik kiyimga mos. Qulay dizayn.",
+      "durability": "Yuqori",
+      "country": "Xitoy"
+    },
+    {
+      "id": "18",
+      "title": "Erkaklar futbolkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Puma",
+      "color": "Qizil",
+      "price": 240000,
+      "oldprice": 290000,
+      "img": [
+        "https://images.uzum.uz/d2ke0a7iub35i07hc60g/original.jpg",
+        "https://images.uzum.uz/d2ke13t2llnd6juil8ag/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport futbolkasi ishlab chiqarilgan. Paxta mato qulay. Issiq kunlar uchun mos. Harakatni cheklamaydi. Yengil.",
+      "durability": "Yuqori",
+      "country": "Bangladesh"
+    },
+    {
+      "id": "19",
+      "title": "Erkaklar nimcha",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz"
+      ],
+      "age": "25-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "sintetik",
+      "brend": "Pull&Bear",
+      "color": "Qora",
+      "price": 410000,
+      "oldprice": 470000,
+      "img": [
+        "https://images.uzum.uz/d4e2hrdv2sjnqk4hct30/original.jpg",
+        "https://images.uzum.uz/d325h4j4eu2up0au4ft0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yengil nimcha ishlab chiqarilgan. Shamoldan himoya qiladi. Juda qulay. Kundalik kiyishga mos. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Xitoy"
+    },
+    {
+      "id": "20",
+      "title": "Erkaklar sport futbolkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-35 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "poliester",
+      "brend": "Under Armour",
+      "color": "Kulrang",
+      "price": 320000,
+      "oldprice": 380000,
+      "img": [
+        "https://images.uzum.uz/d58f4igjsv1neacro7g0/original.jpg",
+        "https://images.uzum.uz/d42cr1uj76okhkd9crbg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport futbolkasi ishlab chiqarilgan. Terini tez quritadi. Mashg‘ulotlar uchun mos. Juda yengil. Qulay.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "21",
+      "title": "Erkaklar palto",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "qish"
+      ],
+      "age": "35-65 yosh",
+      "sizes": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "material": "jun",
+      "brend": "Armani",
+      "color": "To‘q ko‘k",
+      "price": 1650000,
+      "oldprice": 1850000,
+      "img": [
+        "https://images.uzum.uz/ct0318b4nkdilc6c590g/original.jpg",
+        "https://images.uzum.uz/ct0318dpq3ggq63emiqg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun klassik palto ishlab chiqarilgan. Jun mato issiqlikni saqlaydi. Juda nafis dizayn. Rasmiy kiyimga mos. Chidamli.",
+      "durability": "Yuqori",
+      "country": "Italiya"
+    },
+    {
+      "id": "22",
+      "title": "Erkaklar trikotaj kofta",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "25-50 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "trikotaj",
+      "brend": "Defacto",
+      "color": "Kulrang",
+      "price": 360000,
+      "oldprice": 420000,
+      "img": [
+        "https://images.uzum.uz/d2lc3r7iub35i07hi3ig/original.jpg",
+        "https://images.uzum.uz/d2lfbfviub35i07hj870/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yumshoq kofta ishlab chiqarilgan. Juda qulay. Kundalik kiyishga mos. Dizayni sodda. Oson parvarishlanadi.",
+      "durability": "O‘rtacha",
+      "country": "Turkiya"
+    },
+    {
+      "id": "23",
+      "title": "Erkaklar kapyushonli sport kostyumi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "18-35 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Nike",
+      "color": "Qora",
+      "price": 820000,
+      "oldprice": 920000,
+      "img": [
+        "https://images.uzum.uz/cnvb17mpom4ma10qi8eg/original.jpg",
+        "https://images.uzum.uz/cnvb17llqsilsr3khlk0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport kostyumi ishlab chiqarilgan. Kapyushonli dizayn. Juda qulay. Mashg‘ulotlar uchun mos. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "24",
+      "title": "Erkaklar shortigi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Adidas",
+      "color": "Ko‘k",
+      "price": 260000,
+      "oldprice": 310000,
+      "img": [
+        "https://images.uzum.uz/d0tbb9a7s4fo7mqbn1e0/original.jpg",
+        "https://images.uzum.uz/d0tbb9a7s4fo7mqbn1dg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yozgi shortik ishlab chiqarilgan. Juda yengil. Issiq kunlar uchun qulay. Sport va dam olishga mos. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Bangladesh"
+    },
+    {
+      "id": "25",
+      "title": "Erkaklar kamar",
+      "gender": "erkaklar uchun",
+      "season": [
+        "barcha"
+      ],
+      "age": "18-65 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "teri",
+      "brend": "Leather Style",
+      "color": "Qora",
+      "price": 180000,
+      "oldprice": 220000,
+      "img": [
+        "https://images.uzum.uz/ct4909tpb7f3jk8193ng/original.jpg",
+        "https://images.uzum.uz/ct4901dpb7f3jk8193hg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun teridan yasalgan kamar ishlab chiqarilgan. Mustahkam va sifatli. Kundalik va rasmiy kiyimga mos. Uzoq xizmat qiladi. Klassik dizayn.",
+      "durability": "Yuqori",
+      "country": "Turkiya"
+    },
+    {
+      "id": "26",
+      "title": "Erkaklar jinsi kurtkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "18-45 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "denim",
+      "brend": "Levi's",
+      "color": "Ko‘k",
+      "price": 780000,
+      "oldprice": 880000,
+      "img": [
+        "https://images.uzum.uz/d3d38olr1spn6sl27kk0/original.jpg",
+        "https://images.uzum.uz/d3d38qd2lln30qq458i0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun jinsi kurtka ishlab chiqarilgan. Matosi mustahkam. Kundalik kiyishga mos. Shamoldan himoya qiladi. Zamonaviy dizayn.",
+      "durability": "Yuqori",
+      "country": "AQSh"
+    },
+    {
+      "id": "27",
+      "title": "Erkaklar trikotaj sviteri",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "qish"
+      ],
+      "age": "25-55 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "trikotaj",
+      "brend": "LC Waikiki",
+      "color": "Kulrang",
+      "price": 420000,
+      "oldprice": 480000,
+      "img": [
+        "https://images.uzum.uz/d4bd9jtv2sjo4rviaqgg/original.jpg",
+        "https://images.uzum.uz/d4bhbdlv2sjo4rvicf6g/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yumshoq sviter ishlab chiqarilgan. Issiq saqlaydi. Juda qulay. Kundalik kiyimga mos. Oson parvarishlanadi.",
+      "durability": "O‘rtacha",
+      "country": "Turkiya"
+    },
+    {
+      "id": "28",
+      "title": "Erkaklar sport kurtkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "poliester",
+      "brend": "Nike",
+      "color": "Qora",
+      "price": 950000,
+      "oldprice": 1050000,
+      "img": [
+        "https://images.uzum.uz/d3fstq8op562uss33ui0/original.jpg",
+        "https://images.uzum.uz/d3fstqbq345ij963ikpg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport kurtkasi ishlab chiqarilgan. Shamoldan himoya qiladi. Juda yengil. Faol harakatlar uchun mos. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "31",
+      "title": "Erkaklar charm kurtkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "bahor"
+      ],
+      "age": "25-50 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "teri",
+      "brend": "Diesel",
+      "color": "Qora",
+      "price": 1650000,
+      "oldprice": 1850000,
+      "img": [
+        "https://images.uzum.uz/d30rp6r4eu2up0atom20/original.jpg",
+        "https://images.uzum.uz/d30rp8niub35i07khibg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun charm kurtka ishlab chiqarilgan. Juda mustahkam. Shamoldan himoya qiladi. Zamonaviy dizayn. Nafis ko‘rinish.",
+      "durability": "Yuqori",
+      "country": "Italiya"
+    },
+    {
+      "id": "32",
+      "title": "Erkaklar yozgi ko‘ylagi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-45 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "zig‘ir",
+      "brend": "Zara",
+      "color": "Oq",
+      "price": 390000,
+      "oldprice": 450000,
+      "img": [
+        "https://images.uzum.uz/d0e11o0n274j5sclq3u0/original.jpg",
+        "https://images.uzum.uz/ctfva85pb7faledbm9kg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun yozgi ko‘ylak ishlab chiqarilgan. Zig‘ir mato salqin. Issiq kunlar uchun mos. Juda yengil. Qulay.",
+      "durability": "O‘rtacha",
+      "country": "Turkiya"
+    },
+    {
+      "id": "33",
+      "title": "Erkaklar beysbolkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "paxta",
+      "brend": "New Era",
+      "color": "Qora",
+      "price": 190000,
+      "oldprice": 230000,
+      "img": [
+        "https://images.uzum.uz/d31hm852llnd6jum0rm0/original.jpg",
+        "https://images.uzum.uz/d31hm7b4eu2up0aturcg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun beysbolka ishlab chiqarilgan. Quyoshdan himoya qiladi. Juda yengil. Sport uslubiga mos. Qulay.",
+      "durability": "O‘rtacha",
+      "country": "Xitoy"
+    },
+    {
+      "id": "34",
+      "title": "Erkaklar qo‘lqopi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "qish"
+      ],
+      "age": "18-60 yosh",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "material": "teri",
+      "brend": "Columbia",
+      "color": "Qora",
+      "price": 260000,
+      "oldprice": 310000,
+      "img": [
+        "https://images.uzum.uz/d4uom7rs2ta3qj5kdsgg/original.jpg",
+        "https://images.uzum.uz/d4uomg8jsv1o95ci7slg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun qishki qo‘lqop ishlab chiqarilgan. Qo‘llarni issiq saqlaydi. Juda qulay. Sovuq kunlar uchun mos. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Kanada"
+    },
+    {
+      "id": "35",
+      "title": "Erkaklar sharf",
+      "gender": "erkaklar uchun",
+      "season": [
+        "kuz",
+        "qish"
+      ],
+      "age": "18-65 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "jun",
+      "brend": "Mango",
+      "color": "Kulrang",
+      "price": 210000,
+      "oldprice": 260000,
+      "img": [
+        "https://images.uzum.uz/csjkg3rvgbkipf2235f0/original.jpg",
+        "https://images.uzum.uz/csjkg3tpq3ghb2qmirn0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun issiq sharf ishlab chiqarilgan. Jun mato sovuqdan himoya qiladi. Juda qulay. Kundalik kiyimga mos. Yengil.",
+      "durability": "O‘rtacha",
+      "country": "Ispaniya"
+    },
+    {
+      "id": "36",
+      "title": "Erkaklar bel sumkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "barcha"
+      ],
+      "age": "18-45 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "sintetik",
+      "brend": "Puma",
+      "color": "Qora",
+      "price": 340000,
+      "oldprice": 390000,
+      "img": [
+        "https://images.uzum.uz/csr06vdpq3ggq63d9e5g/original.jpg",
+        "https://images.uzum.uz/csr0723vgbkpg1nm90bg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun bel sumkasi ishlab chiqarilgan. Juda qulay. Kundalik foydalanishga mos. Yengil va ixcham. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Xitoy"
+    },
+    {
+      "id": "37",
+      "title": "Erkaklar ryukzaki",
+      "gender": "erkaklar uchun",
+      "season": [
+        "barcha"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "poliester",
+      "brend": "Nike",
+      "color": "Kulrang",
+      "price": 520000,
+      "oldprice": 600000,
+      "img": [
+        "https://images.uzum.uz/cnveld6pom4ma10qjds0/original.jpg",
+        "https://images.uzum.uz/cnveldepom4ma10qjdsg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun ryukzak ishlab chiqarilgan. Juda sig‘imli. Kundalik va sport uchun mos. Yengil. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "38",
+      "title": "Erkaklar klassik jileti",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "30-60 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "jun",
+      "brend": "H&M",
+      "color": "To‘q kulrang",
+      "price": 470000,
+      "oldprice": 540000,
+      "img": [
+        "https://images.uzum.uz/cuooi6dht56sc95f4mf0/original.jpg",
+        "https://images.uzum.uz/cuooi6ei4n324lrafnqg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun klassik jilet ishlab chiqarilgan. Rasmiy kiyimga mos. Juda qulay. Nafis dizayn. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Shvetsiya"
+    },
+    {
+      "id": "40",
+      "title": "Erkaklar klassik soati",
+      "gender": "erkaklar uchun",
+      "season": [
+        "barcha"
+      ],
+      "age": "25-65 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "metall",
+      "brend": "Casio",
+      "color": "Kumush",
+      "price": 980000,
+      "oldprice": 1100000,
+      "img": [
+        "https://images.uzum.uz/d1oaq3fnrkoeo1hjqufg/original.jpg",
+        "https://images.uzum.uz/d1oaq309oh61u9a43uug/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun klassik soat ishlab chiqarilgan. Dizayni nafis. Kundalik va rasmiy uslubga mos. Aniqligi yuqori. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Yaponiya"
+    },
+    {
+      "id": "41",
+      "title": "Erkaklar sport soati",
+      "gender": "erkaklar uchun",
+      "season": [
+        "barcha"
+      ],
+      "age": "18-45 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "silikon",
+      "brend": "Xiaomi",
+      "color": "Qora",
+      "price": 620000,
+      "oldprice": 700000,
+      "img": [
+        "https://images.uzum.uz/d50j6rbtqdhua1usq0k0/original.jpg",
+        "https://images.uzum.uz/d4fa7rej76ooegrm0f80/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport soati ishlab chiqarilgan. Jismoniy faollikni kuzatadi. Juda qulay. Zamonaviy dizayn. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Xitoy"
+    },
+    {
+      "id": "42",
+      "title": "Erkaklar uy kostyumi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "barcha"
+      ],
+      "age": "18-60 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "paxta",
+      "brend": "Defacto",
+      "color": "Ko‘k",
+      "price": 480000,
+      "oldprice": 550000,
+      "img": [
+        "https://images.uzum.uz/ct6m76tpq3gujfcgh52g/original.jpg",
+        "https://images.uzum.uz/ct6m6rdpq3gujfcgh4tg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun uy kostyumi ishlab chiqarilgan. Juda qulay. Dam olish uchun mos. Yengil mato. Oson yuviladi.",
+      "durability": "O‘rtacha",
+      "country": "Turkiya"
+    },
+    {
+      "id": "43",
+      "title": "Erkaklar sport shortigi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-35 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "poliester",
+      "brend": "Nike",
+      "color": "Qora",
+      "price": 290000,
+      "oldprice": 340000,
+      "img": [
+        "https://images.uzum.uz/d53drmrs2tab83s7elrg/original.jpg",
+        "https://images.uzum.uz/d53drmrs2tab83s7elr0/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport shortik ishlab chiqarilgan. Juda yengil. Mashg‘ulotlar uchun mos. Harakatni cheklamaydi. Qulay.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "45",
+      "title": "Erkaklar sport kepkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "paxta",
+      "brend": "Adidas",
+      "color": "Oq",
+      "price": 210000,
+      "oldprice": 260000,
+      "img": [
+        "https://images.uzum.uz/d3jq35dsp2tkksspltkg/original.jpg",
+        "https://images.uzum.uz/cv27p63vgbkm5ehhpf10/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport kepka ishlab chiqarilgan. Quyoshdan himoya qiladi. Juda yengil. Sport uslubiga mos. Qulay.",
+      "durability": "O‘rtacha",
+      "country": "Xitoy"
+    },
+    {
+      "id": "46",
+      "title": "Erkaklar klassik sumkasi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "barcha"
+      ],
+      "age": "25-60 yosh",
+      "sizes": [
+        "Standart"
+      ],
+      "material": "teri",
+      "brend": "Guess",
+      "color": "Qora",
+      "price": 1350000,
+      "oldprice": 1500000,
+      "img": [
+        "https://images.uzum.uz/cvrbreei4n37npanu1q0/original.jpg",
+        "https://images.uzum.uz/cud649ui4n324lr73n8g/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun klassik sumka ishlab chiqarilgan. Juda sig‘imli. Rasmiy kiyimga mos. Mustahkam. Nafis dizayn.",
+      "durability": "Yuqori",
+      "country": "AQSh"
+    },
+    {
+      "id": "47",
+      "title": "Erkaklar sport kostyumi",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "kuz"
+      ],
+      "age": "18-40 yosh",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "material": "poliester",
+      "brend": "Puma",
+      "color": "To‘q ko‘k",
+      "price": 860000,
+      "oldprice": 960000,
+      "img": [
+        "https://images.uzum.uz/d4vu07rs2tab83s68tc0/original.jpg",
+        "https://images.uzum.uz/d4vu07ojsv1neacp6pjg/original.jpg"
+      ],
+      "tavsif": "Erkaklar uchun sport kostyumi ishlab chiqarilgan. Juda qulay. Mashg‘ulotlar uchun mos. Yengil. Mustahkam.",
+      "durability": "Yuqori",
+      "country": "Vyetnam"
+    },
+    {
+      "id": "3fbf",
+      "title": "kurtka",
+      "gender": "erkaklar uchun",
+      "season": [],
+      "age": "18-40",
+      "sizes": [],
+      "material": "jun",
+      "brend": "chanel",
+      "color": "qizil",
+      "price": 200000,
+      "oldprice": 250000,
+      "img": [
+        "https://admin.di-sport.uz/storage/galleries/6102/JL6zkC2zqEIWH342pPwe13969XA_324_101.png.webp",
+        "https://admin.di-sport.uz/storage/galleries/6102/JL6zkC2zqEIWH342pPwe13969XA_324_101.png.webp",
+        "https://admin.di-sport.uz/storage/galleries/6102/JL6zkC2zqEIWH342pPwe13969XA_324_101.png.webp",
+        "https://admin.di-sport.uz/storage/galleries/6102/JL6zkC2zqEIWH342pPwe13969XA_324_101.png.webp"
+      ]
+    },
+    {
+      "id": "1774901249773",
+      "title": "",
+      "gender": "erkaklar uchun",
+      "season": [],
+      "age": "",
+      "sizes": [],
+      "material": "",
+      "brend": "",
+      "color": "",
+      "price": 0,
+      "oldprice": null,
+      "img": [],
+      "createdAt": "2026-03-30T20:07:29.773Z"
+    }
+  ],
+  "shoes": [
+    {
+      "id": "1",
+      "name": "Nike Air Force 1",
+      "brand": "Nike",
+      "price": 1250000,
+      "category": "poyabzal",
+      "type": "sneakers",
+      "gender": "erkaklar",
+      "size": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "color": "oq",
+      "image": "https://images.uzum.uz/d506k9jtqdhua1usn5h0/original.jpg",
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "name": "Nike Air Max 90",
+      "brand": "Nike",
+      "price": 1350000,
+      "category": "poyabzal",
+      "type": "sport",
+      "gender": "erkaklar",
+      "size": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "color": "kulrang",
+      "image": "https://images.uzum.uz/d3ps1drq345pkir6nbd0/original.jpg",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "name": "Nike Revolution 6",
+      "brand": "Nike",
+      "price": 750000,
+      "category": "poyabzal",
+      "type": "sport",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "color": "qora",
+      "image": "https://images.uzum.uz/d4a6ei6j76ohd6e1a790/original.jpg",
+      "rating": 4.5,
+      "inStock": true
+    },
+    {
+      "id": "4",
+      "name": "Adidas Superstar",
+      "brand": "Adidas",
+      "price": 1100000,
+      "category": "poyabzal",
+      "type": "sneakers",
+      "gender": "erkaklar",
+      "size": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "color": "oq",
+      "image": "https://images.uzum.uz/d5ftk88jsv1neacth9r0/original.jpg",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "name": "Adidas Stan Smith",
+      "brand": "Adidas",
+      "price": 1200000,
+      "category": "poyabzal",
+      "type": "classic",
+      "gender": "erkaklar",
+      "size": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "color": "oq-yashil",
+      "image": "https://images.uzum.uz/cjlknt4jvf2ofbh84sa0/original.jpg",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "6",
+      "name": "Adidas Ultraboost",
+      "brand": "Adidas",
+      "price": 1600000,
+      "category": "poyabzal",
+      "type": "sport",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "color": "pushti",
+      "image": "https://images.uzum.uz/cju8o0cjvf2hdh3f81ug/original.jpg",
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": "7",
+      "name": "Puma RS-X",
+      "brand": "Puma",
+      "price": 980000,
+      "category": "poyabzal",
+      "type": "sneakers",
+      "gender": "erkaklar",
+      "size": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "color": "kulrang",
+      "image": "https://images.uzum.uz/d4pbenjtqdhgicasb740/original.jpg",
+      "rating": 4.6,
+      "inStock": false
+    },
+    {
+      "id": "8",
+      "name": "Puma Smash",
+      "brand": "Puma",
+      "price": 850000,
+      "category": "poyabzal",
+      "type": "classic",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "color": "oq",
+      "image": "https://images.uzum.uz/d49df6uj76ohd6e125qg/original.jpg",
+      "rating": 4.4,
+      "inStock": true
+    },
+    {
+      "id": "9",
+      "name": "Reebok Classic",
+      "brand": "Reebok",
+      "price": 900000,
+      "category": "poyabzal",
+      "type": "classic",
+      "gender": "erkaklar",
+      "size": [
+        40,
+        41,
+        42
+      ],
+      "color": "oq",
+      "image": "https://images.uzum.uz/d4pbenjtqdhgicasb740/original.jpg",
+      "rating": 4.5,
+      "inStock": true
+    },
+    {
+      "id": "10",
+      "name": "Reebok Zig Kinetica",
+      "brand": "Reebok",
+      "price": 1050000,
+      "category": "poyabzal",
+      "type": "sport",
+      "gender": "erkaklar",
+      "size": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "color": "qora",
+      "image": "https://images.uzum.uz/d4rftcrs2taeh32792m0/original.jpg",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "11",
+      "name": "New Balance 574",
+      "brand": "New Balance",
+      "price": 1150000,
+      "category": "poyabzal",
+      "type": "sneakers",
+      "gender": "erkaklar",
+      "size": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "color": "kulrang",
+      "image": "https://images.uzum.uz/d3pnn4b4eu2ogp30ttsg/original.jpg",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": "12",
+      "name": "New Balance 327",
+      "brand": "New Balance",
+      "price": 1250000,
+      "category": "poyabzal",
+      "type": "sneakers",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "color": "bej",
+      "image": "https://images.uzum.uz/d5f0qhbtqdhjp1vee17g/original.jpg",
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": "13",
+      "name": "Asics Gel-Kayano",
+      "brand": "Asics",
+      "price": 1450000,
+      "category": "poyabzal",
+      "type": "sport",
+      "gender": "erkaklar",
+      "size": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "color": "ko‘k",
+      "image": "https://images.uzum.uz/d5flsegjsv1neactd5n0/original.jpg",
+      "rating": 4.9,
+      "inStock": true
+    },
+    {
+      "id": "14",
+      "name": "Asics Gel-Contend",
+      "brand": "Asics",
+      "price": 980000,
+      "category": "poyabzal",
+      "type": "sport",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "color": "oq-ko‘k",
+      "image": "https://olcha.uz/image/700x700/products/2022-10-28/muzhskie-krossovki-asics-gel-contend-7-44-162671-0.jpeg",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "15",
+      "name": "Fila Disruptor",
+      "brand": "Fila",
+      "price": 890000,
+      "category": "poyabzal",
+      "type": "sneakers",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "color": "oq",
+      "image": "",
+      "rating": 4.4,
+      "inStock": true
+    },
+    {
+      "id": "17",
+      "name": "Converse Chuck Taylor",
+      "brand": "Converse",
+      "price": 850000,
+      "category": "poyabzal",
+      "type": "classic",
+      "gender": "erkaklar",
+      "size": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "color": "qora",
+      "image": "https://images.uzum.uz/d2auvgd2lln4bo5dhsj0/original.jpg",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": "18",
+      "name": "Converse Platform",
+      "brand": "Converse",
+      "price": 950000,
+      "category": "poyabzal",
+      "type": "classic",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38
+      ],
+      "color": "oq",
+      "image": "https://images.uzum.uz/cdpje7avtie1lhbe0i1g/original.jpg",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "19",
+      "name": "Vans Old Skool",
+      "brand": "Vans",
+      "price": 900000,
+      "category": "poyabzal",
+      "type": "sneakers",
+      "gender": "erkaklar",
+      "size": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "color": "qora",
+      "image": "https://images.uzum.uz/ct1do43vgbkpg1no1eh0/original.jpg",
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": "20",
+      "name": "Vans Slip-On",
+      "brand": "Vans",
+      "price": 820000,
+      "category": "poyabzal",
+      "type": "classic",
+      "gender": "ayollar",
+      "size": [
+        36,
+        37,
+        38,
+        39
+      ],
+      "color": "shaxmat",
+      "image": "https://images.uzum.uz/d1jq66k3obprdtm8c1e0/original.jpg",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "21",
+      "name": "Jordan 1 Retro",
+      "brand": "Jordan",
+      "price": 2200000,
+      "category": "poyabzal",
+      "type": "premium",
+      "gender": "erkaklar",
+      "size": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "color": "qizil-qora",
+      "image": "https://images.uzum.uz/d3ps2p34eu2ogp30vl9g/original.jpg",
+      "rating": 4.9,
+      "inStock": true
+    }
+  ],
+  "accessories": [
+    {
+      "id": "1",
+      "title": "Erkaklar qishki shapka",
+      "type": "shapka",
+      "gender": "erkaklar uchun",
+      "season": [
+        "qish"
+      ],
+      "age": "18-50 yosh",
+      "material": "jun",
+      "brend": "Nike",
+      "color": [
+        "Qora"
+      ],
+      "price": 89000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d3qurlb4eu2ogp317a0g/original.jpg",
+        "https://images.uzum.uz/d39tf5lr1spqpknjd3h0/original.jpg"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Unisex sport kepka",
+      "type": "kepka",
+      "gender": "unisex",
+      "season": [
+        "bahor",
+        "yoz"
+      ],
+      "age": "16-40 yosh",
+      "material": "paxta",
+      "brend": "Adidas",
+      "color": [
+        "Ko‘k"
+      ],
+      "price": 79000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d1af9ti7s4fup34app00/original.jpg",
+        "https://images.uzum.uz/d19ak2j3uvppu2acd6g0/original.jpg"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Erkaklar charm brasleti",
+      "type": "braslet",
+      "gender": "erkaklar uchun",
+      "age": "20-50 yosh",
+      "material": "charm",
+      "brend": "Steel",
+      "color": [
+        "Qora"
+      ],
+      "price": 119000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/cv966ujvgbkm5ehjkt3g/original.jpg",
+        "https://images.uzum.uz/cv967atpb7f9qcnh7n70/original.jpg"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Ayollar uzugi",
+      "type": "uzuk",
+      "gender": "ayollar uchun",
+      "age": "18-40 yosh",
+      "material": "kumush",
+      "brend": "Sokolov",
+      "color": [
+        "Kumush"
+      ],
+      "size": [
+        "16",
+        "17",
+        "18"
+      ],
+      "price": 189000,
+      "rating": 4.9,
+      "img": [
+        "https://images.uzum.uz/crcsa1s2gps3jqbf8rmg/original.jpg",
+        "https://images.uzum.uz/crcpc67s09cvvbjqijj0/original.jpg"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Quyoshdan himoyalovchi ko‘zoynak",
+      "type": "achki",
+      "gender": "unisex",
+      "season": [
+        "yoz"
+      ],
+      "age": "18-50 yosh",
+      "material": "plastik",
+      "brend": "Ray-Ban",
+      "color": [
+        "Qora"
+      ],
+      "uvProtection": "UV400",
+      "price": 249000,
+      "rating": 4.8,
+      "img": [
+        "https://images.uzum.uz/cqj4nmkqvsse8letiu20/original.jpg",
+        "https://images.uzum.uz/cqa3fbkqvss6ad8i4lfg/original.jpg"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Erkaklar qo‘l soati",
+      "type": "soat",
+      "gender": "erkaklar uchun",
+      "age": "20-60 yosh",
+      "mechanism": "quartz",
+      "brend": "Casio",
+      "material": "po‘lat",
+      "color": [
+        "Qora"
+      ],
+      "waterproof": true,
+      "price": 399000,
+      "rating": 4.9,
+      "img": [
+        "https://images.uzum.uz/d2plv3j4eu2h0tmpqms0/original.jpg",
+        "https://images.uzum.uz/d2plv3l2llnd6juk10f0/original.jpg"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Ayollar kepkasi",
+      "type": "kepka",
+      "gender": "ayollar uchun",
+      "season": [
+        "yoz"
+      ],
+      "material": "paxta",
+      "brend": "H&M",
+      "color": [
+        "Oq"
+      ],
+      "price": 69000,
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/d4qmg3bs2taeh326v1kg/original.jpg",
+        "https://images.uzum.uz/d4qmg0jtqdhgicasov10/original.jpg"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Erkaklar uzugi",
+      "type": "uzuk",
+      "gender": "erkaklar uchun",
+      "material": "po‘lat",
+      "brend": "Steel Ring",
+      "color": [
+        "Qora"
+      ],
+      "size": [
+        "18",
+        "19",
+        "20"
+      ],
+      "price": 99000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d06c05tpb7f46s88hpb0/original.jpg",
+        "https://images.uzum.uz/cgfuevnhj8j9g69b0j80/original.jpg"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Ayollar brasleti",
+      "type": "braslet",
+      "gender": "ayollar uchun",
+      "material": "metall",
+      "brend": "Pandora",
+      "color": [
+        "Kumush"
+      ],
+      "price": 159000,
+      "rating": 4.8,
+      "img": [
+        "https://images.uzum.uz/d4k01g5sp2tr82i75mtg/original.jpg",
+        "https://images.uzum.uz/d4k01ndsp2tr82i75n20/original.jpg"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Ayollar qo‘l soati",
+      "type": "soat",
+      "gender": "ayollar uchun",
+      "mechanism": "quartz",
+      "brend": "Michael Kors",
+      "material": "po‘lat",
+      "color": [
+        "Oltin"
+      ],
+      "waterproof": true,
+      "price": 459000,
+      "rating": 4.8,
+      "img": [
+        "https://images.uzum.uz/d44tk5tv2sjo4rvgdri0/original.jpg",
+        "https://images.uzum.uz/d44tk65v2sjo4rvgdrj0/original.jpg"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Unisex yozgi kepka premium",
+      "type": "kepka",
+      "gender": "unisex",
+      "season": [
+        "yoz"
+      ],
+      "material": "paxta",
+      "brend": "Puma",
+      "color": [
+        "Qora",
+        "Yashil"
+      ],
+      "price": 99000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d38nhkd2llnbilepfnng/original.jpg",
+        "https://images.uzum.uz/d3jofjbs2ta3tt1p5mq0/original.jpg"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Ayollar qishki shapka",
+      "type": "shapka",
+      "gender": "ayollar uchun",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "Zara",
+      "color": [
+        "Bej"
+      ],
+      "price": 109000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/d42hhgtv2sjj05osi58g/original.jpg",
+        "https://images.uzum.uz/d42hhglsp2tj49o7v6ig/original.jpg"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Erkaklar sport soati",
+      "type": "soat",
+      "gender": "erkaklar uchun",
+      "mechanism": "digital",
+      "brend": "Skmei",
+      "material": "plastik",
+      "color": [
+        "Qora"
+      ],
+      "waterproof": true,
+      "price": 259000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d3ki0nrq345maiiv815g/original.jpg",
+        "https://images.uzum.uz/d3ki0ntsp2tqi1atmddg/original.jpg"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Ayollar moda ko‘zoynagi",
+      "type": "achki",
+      "gender": "ayollar uchun",
+      "season": [
+        "yoz"
+      ],
+      "material": "plastik",
+      "brend": "Prada",
+      "color": [
+        "Qora"
+      ],
+      "uvProtection": "UV400",
+      "price": 299000,
+      "rating": 4.8,
+      "img": [
+        "https://images.uzum.uz/cpa8uhvj2e4hhrn34nb0/original.jpg",
+        "https://images.uzum.uz/cpa8uhs0u44vrh8f6m20/original.jpg"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Erkaklar kumush uzugi",
+      "type": "uzuk",
+      "gender": "erkaklar uchun",
+      "material": "kumush",
+      "brend": "Silver Man",
+      "color": [
+        "Kumush"
+      ],
+      "size": [
+        "18",
+        "19",
+        "20"
+      ],
+      "price": 179000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/d1a24mr3uvppu2acj8d0/original.jpg",
+        "https://images.uzum.uz/d1a24vj3uvppu2acj8e0/original.jpg"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Ayollar nafis brasleti",
+      "type": "braslet",
+      "gender": "ayollar uchun",
+      "material": "oltin qoplama",
+      "brend": "Elegance",
+      "color": [
+        "Oltin"
+      ],
+      "price": 219000,
+      "rating": 4.8,
+      "img": [
+        "https://images.uzum.uz/d54nbgjtqdhua1uu3s5g/original.jpg",
+        "https://images.uzum.uz/d54nbq0jsv1neacqnds0/original.jpg"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Erkaklar yozgi kepkasi",
+      "type": "kepka",
+      "gender": "erkaklar uchun",
+      "season": [
+        "bahor",
+        "yoz"
+      ],
+      "material": "paxta",
+      "brend": "Under Armour",
+      "color": [
+        "Kulrang"
+      ],
+      "price": 89000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d53e7q8jsv1neacqcc3g/original.jpg",
+        "https://images.uzum.uz/d53e7qbs2tab83s7ersg/original.jpg"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Unisex klassik ko‘zoynak",
+      "type": "achki",
+      "gender": "unisex",
+      "season": [
+        "yoz"
+      ],
+      "material": "plastik",
+      "brend": "Polaroid",
+      "color": [
+        "Jigarrang"
+      ],
+      "uvProtection": "UV400",
+      "price": 229000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/ctgftrc5j42dmkojar00/original.jpg",
+        "https://images.uzum.uz/ctgftrc5j42dmkojar0g/original.jpg"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Erkaklar po‘lat brasleti",
+      "type": "braslet",
+      "gender": "erkaklar uchun",
+      "material": "po‘lat",
+      "brend": "Steel Pro",
+      "color": [
+        "Qora"
+      ],
+      "price": 139000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d1a3pt27s4fup34aoc4g/original.jpg",
+        "https://images.uzum.uz/d1a3pt8n274lpu3a7le0/original.jpg"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Ayollar minimal uzuk",
+      "type": "uzuk",
+      "gender": "ayollar uchun",
+      "material": "kumush",
+      "brend": "Minimal",
+      "color": [
+        "Kumush"
+      ],
+      "size": [
+        "16",
+        "17"
+      ],
+      "price": 129000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/cvnn1f47fd1p445r3m50/original.jpg",
+        "https://images.uzum.uz/cusm8ctpb7f9qcndqm1g/original.jpg"
+      ]
+    }
+  ],
+  "home": [
+    {
+      "id": "1",
+      "title": "Oshxona stuli",
+      "type": "stul",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "yog'och",
+      "brend": "IKEA",
+      "color": [
+        "Qora",
+        "Oq"
+      ],
+      "price": 250000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d45emp6j76ohd6dvstr0/original.jpg",
+        "https://images.uzum.uz/d45ekdlsp2tk7h63cr0g/original.jpg"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Choynak 1.5L",
+      "type": "choynak",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "brend": "Tefal",
+      "color": [
+        "Qizil"
+      ],
+      "price": 89000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/d3vkbuej76ol453ctgq0/original.jpg",
+        "https://images.uzum.uz/d3vkbu5sp2tj49o72rj0/original.jpg"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Plastik idish to‘plami 10 dona",
+      "type": "idish",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "plastmassa",
+      "brend": "IKEA",
+      "color": [
+        "Oq",
+        "Moviy"
+      ],
+      "price": 120000,
+      "rating": 4.2,
+      "img": [
+        "https://images.uzum.uz/d3j0hfrq345jjqc6srag/original.jpg",
+        "https://images.uzum.uz/d3fs8gjq345ij963i9l0/original.jpg"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Lamp 60W",
+      "type": "lamp",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "brend": "Philips",
+      "color": [
+        "Oq"
+      ],
+      "price": 95000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d1p3hh5sp2tm1pii7gsg/original.jpg",
+        "https://images.uzum.uz/cv7q50dpb7f9qcngqrdg/original.jpg"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Matras 200x180 cm",
+      "type": "matras",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "IKEA",
+      "color": [
+        "Oq"
+      ],
+      "price": 2800000,
+      "rating": 4.8,
+      "img": [
+        "https://images.uzum.uz/d517stgjsv1neacpknf0/original.jpg",
+        "https://images.uzum.uz/d517stjs2tab83s6mvr0/original.jpg"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Mikroto‘lqin pech",
+      "type": "pech",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "brend": "Samsung",
+      "color": [
+        "Qora",
+        "Oq"
+      ],
+      "price": 890000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d5geisjtqdhodfdkprdg/original.jpg",
+        "https://images.uzum.uz/d5gej03s2tab83saq970/original.jpg"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Stol oshxona",
+      "type": "stol",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "yog'och",
+      "brend": "IKEA",
+      "color": [
+        "Qora",
+        "Qizil"
+      ],
+      "price": 450000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d51u77rs2tab83s6v9qg/original.jpg",
+        "https://images.uzum.uz/d4intfmj76oneqamj3rg/original.jpg"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Kofe mashinasi",
+      "type": "kofe mashinasi",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "plastmassa",
+      "brend": "Nespresso",
+      "color": [
+        "Qora"
+      ],
+      "price": 950000,
+      "rating": 4.8,
+      "img": [
+        "https://images.uzum.uz/d21n14niub3cuo9e0ts0/original.jpg",
+        "https://images.uzum.uz/d21n14l2llnbjcofs7s0/original.jpg"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "To‘shak yostiqli",
+      "type": "to‘shak",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "paxta",
+      "brend": "IKEA",
+      "color": [
+        "Oq"
+      ],
+      "price": 150000,
+      "rating": 4.3,
+      "img": [
+        "https://images.uzum.uz/d5dqmqrtqdhjp1ve37r0/original.jpg",
+        "https://images.uzum.uz/d5dqmsbtqdhjp1ve37sg/original.jpg"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Shisha stakan to‘plami 6 dona",
+      "type": "idish",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "shisha",
+      "brend": "Luminarc",
+      "color": [
+        "Oq"
+      ],
+      "price": 80000,
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/d4ts3d0jsv1o95chtejg/original.jpg",
+        "https://images.uzum.uz/d4ts3cjtqdhua1urti80/original.jpg"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Tozalash changyutgichi",
+      "type": "elektr jihoz",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "plastmassa",
+      "brend": "Dyson",
+      "color": [
+        "Qora"
+      ],
+      "price": 1450000,
+      "rating": 4.9,
+      "img": [
+        "https://images.uzum.uz/d1n262vnrkoeo1hjhc70/original.jpg",
+        "https://images.uzum.uz/d1n2665sp2tm1pihnj6g/original.jpg"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Pechka ",
+      "type": "pech aksessuari",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "brend": "Samsung",
+      "color": [
+        "Qora"
+      ],
+      "price": 120000,
+      "rating": 4.3,
+      "img": [
+        "https://images.uzum.uz/d4iu5j5v2sjnqk4j0o0g/original.jpg",
+        "https://images.uzum.uz/d4ngfvrs2taeh325tj5g/original.jpg"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Yog‘och plastinka",
+      "type": "idish",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "yog'och",
+      "brend": "IKEA",
+      "color": [
+        "Oq",
+        "Qora"
+      ],
+      "price": 60000,
+      "rating": 4.2,
+      "img": [
+        "https://images.uzum.uz/d1qd0c7nrko5rk1c5od0/original.jpg",
+        "https://images.uzum.uz/d1qd0bo9oh61u9a4jqm0/original.jpg"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Vanna o‘rnatish aksessuari",
+      "type": "vanna aksessuari",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "brend": "Teka",
+      "color": [
+        "Oq",
+        "Kulrang"
+      ],
+      "price": 250000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d3cm4j21146soq7c0hng/original.jpg",
+        "https://images.uzum.uz/d3cm215r1spn6sl256gg/original.jpg"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Elektr choynak 1.7L",
+      "type": "choynak",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "brend": "Tefal",
+      "color": [
+        "Qizil",
+        "Oq"
+      ],
+      "price": 180000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d13qrsgn274lpu38ofd0/original.jpg",
+        "https://images.uzum.uz/d13qs8q7s4fr083f18s0/original.jpg"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Oshxona skovorodkasi 28 cm",
+      "type": "skovorodka",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "brend": "Tefal",
+      "color": [
+        "Qora"
+      ],
+      "price": 220000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/d1hpqtviub335orlr04g/original.jpg",
+        "https://images.uzum.uz/d1hpqtviub335orlr050/original.jpg"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Stol lampasi",
+      "type": "lamp",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "metall",
+      "color": [
+        "Oq",
+        "Qora"
+      ],
+      "price": 120000,
+      "brend": "Philips",
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/d1jahb43obprdtm898r0/original.jpg",
+        "https://images.uzum.uz/d1jahca1146hm2be770g/original.jpg"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "To‘shak 140x200 cm",
+      "type": "to‘shak",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "paxta",
+      "brend": "IKEA",
+      "color": [
+        "Oq"
+      ],
+      "price": 800000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d47j1eej76ohd6e0ic7g/original.jpg",
+        "https://images.uzum.uz/d489jcdsp2tr82i3f60g/original.jpg"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Uy shoyi aksessuarlari",
+      "type": "dekor",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "yog'och",
+      "brend": "IKEA",
+      "color": [
+        "Oq",
+        "Moviy"
+      ],
+      "price": 95000,
+      "rating": 4.3,
+      "img": [
+        "https://images.uzum.uz/d2vea57iub35i07k4q10/original.jpg",
+        "https://images.uzum.uz/d2vea534eu2hs07s85jg/original.jpg"
+      ]
+    },
+    {
+      "id": "1",
+      "title": "Oshxona stuli",
+      "type": "stul",
+      "gender": "unisex",
+      "season": [
+        "yoz",
+        "bahor",
+        "kuz",
+        "qish"
+      ],
+      "material": "yog'och",
+      "brend": "IKEA",
+      "color": [
+        "Qora",
+        "Oq"
+      ],
+      "price": 250000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d45emp6j76ohd6dvstr0/original.jpg",
+        "https://images.uzum.uz/d45ekdlsp2tk7h63cr0g/original.jpg"
+      ]
+    }
+  ],
+  "qishkiKolleksiya": [
+    {
+      "id": "1",
+      "title": "Qalin kurtka",
+      "type": "kurtka",
+      "gender": "unisex",
+      "season": [
+        "qish"
+      ],
+      "material": "poliester",
+      "brend": "Columbia",
+      "color": [
+        "Qora",
+        "Ko‘k"
+      ],
+      "price": 850000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/d4imf1uj76oneqamhsmg/original.jpg",
+        "https://images.uzum.uz/d4imf1tv2sjnqk4isf90/original.jpg"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Qishki etik",
+      "type": "poyabzal",
+      "gender": "erkak",
+      "season": [
+        "qish"
+      ],
+      "material": "teri",
+      "brend": "Timberland",
+      "color": [
+        "Qora",
+        "Jigarrang"
+      ],
+      "price": 720000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d58h3hgjsv1neacrou9g/original.jpg",
+        "https://images.uzum.uz/d58h3hojsv1neacroua0/original.jpg"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Qalin sharf",
+      "type": "aksessuar",
+      "gender": "unisex",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "H&M",
+      "color": [
+        "Qizil",
+        "Ko‘k"
+      ],
+      "price": 120000,
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/d4vvq30jsv1neacp7uj0/original.jpg",
+        "https://images.uzum.uz/d4vvp1gjsv1neacp7u2g/original.jpg"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Issiq qo‘lqop",
+      "type": "aksessuar",
+      "gender": "unisex",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "Nike",
+      "color": [
+        "Qora"
+      ],
+      "price": 90000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/crv4s8csslojjk5r0je0/original.jpg",
+        "https://images.uzum.uz/crv4sdssslojjk5r0jg0/original.jpg"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Qalin sviter",
+      "type": "kofta",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "paxta",
+      "brend": "Zara",
+      "color": [
+        "Moviy",
+        "Oq"
+      ],
+      "price": 300000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d2lc3r7iub35i07hi3ig/original.jpg",
+        "https://images.uzum.uz/d2lfbfviub35i07hj870/original.jpg"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Qalin kurtka - ayol",
+      "type": "kurtka",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "poliester",
+      "brend": "Columbia",
+      "color": [
+        "Qizil",
+        "Oq"
+      ],
+      "price": 780000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d4mor3tsp2tr82i838bg/original.jpg",
+        "https://images.uzum.uz/d4mor3tsp2tr82i838bg/original.jpg"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Issiq etik - unisex",
+      "type": "poyabzal",
+      "gender": "unisex",
+      "season": [
+        "qish"
+      ],
+      "material": "teri",
+      "brend": "Timberland",
+      "color": [
+        "Qora",
+        "Jigarrang"
+      ],
+      "price": 820000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d3r7tmj4eu2v7vmckq0g/original.jpg",
+        "https://images.uzum.uz/d3r7tmj4eu2v7vmckq0g/original.jpg"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Jun sharf - unisex",
+      "type": "aksessuar",
+      "gender": "unisex",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "H&M",
+      "color": [
+        "Moviy",
+        "Qora"
+      ],
+      "price": 130000,
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/csqfu1jvgbkpg1nm47ig/original.jpg",
+        "https://images.uzum.uz/csqfu2lpq3ggq63d4hl0/original.jpg"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Qo‘lqop - ayol",
+      "type": "aksessuar",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "Nike",
+      "color": [
+        "Qizil"
+      ],
+      "price": 95000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d4ae525v2sjo4rvi2qb0/original.jpg",
+        "https://images.uzum.uz/d4ae52lv2sjo4rvi2qbg/original.jpg"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Qalin sviter - erkak",
+      "type": "kofta",
+      "gender": "erkak",
+      "season": [
+        "qish"
+      ],
+      "material": "paxta",
+      "brend": "Zara",
+      "color": [
+        "Qora",
+        "Oq"
+      ],
+      "price": 320000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d55jqubs2tab83s81o30/original.jpg",
+        "https://images.uzum.uz/d55jr2bs2tab83s81o40/original.jpg"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Qalin shlyapa - ayol",
+      "type": "aksessuar",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "H&M",
+      "color": [
+        "Qora"
+      ],
+      "price": 60000,
+      "rating": 4.3,
+      "img": [
+        "https://images.uzum.uz/d4r7gm3tqdhgicasuplg/original.jpg",
+        "https://images.uzum.uz/d4vc4qrs2ta3qj5kjgm0/original.jpg"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Issiq etik - ayol",
+      "type": "poyabzal",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "teri",
+      "brend": "Adidas",
+      "color": [
+        "Qora",
+        "Jigarrang"
+      ],
+      "price": 780000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d4hfsgtsp2tr82i69mr0/original.jpg",
+        "https://images.uzum.uz/d4hfsgtv2sjnqk4igiug/original.jpg"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Qalin kurtka - erkak",
+      "type": "kurtka",
+      "gender": "erkak",
+      "season": [
+        "qish"
+      ],
+      "material": "poliester",
+      "brend": "Columbia",
+      "color": [
+        "Qora",
+        "Ko‘k"
+      ],
+      "price": 850000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/d4o3vukeevj8q4jg2ah0/original.jpg",
+        "https://images.uzum.uz/d4o3vurtqdhgicaru3l0/original.jpg"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Jun sharf - ayol",
+      "type": "aksessuar",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "Zara",
+      "color": [
+        "Qizil"
+      ],
+      "price": 120000,
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/d4e3kqtv2sjnqk4hdj30/original.jpg",
+        "https://images.uzum.uz/d4e3kulv2sjnqk4hdj60/original.jpg"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Qo‘lqop - erkak",
+      "type": "aksessuar",
+      "gender": "erkak",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "Nike",
+      "color": [
+        "Qora"
+      ],
+      "price": 95000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d4qsal8jsv1o95cgt4b0/original.jpg",
+        "https://images.uzum.uz/d4qsal8jsv1o95cgt4b0/original.jpg"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Qalin kurtka - ayol",
+      "type": "kurtka",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "poliester",
+      "brend": "Columbia",
+      "color": [
+        "Qora",
+        "Ko‘k"
+      ],
+      "price": 820000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d4fdvjdv2sjnqk4hsnfg/original.jpg",
+        "https://images.uzum.uz/d3gl3fgn274tenclhdd0/original.jpg"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Issiq etik - ayol",
+      "type": "poyabzal",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "teri",
+      "brend": "Adidas",
+      "color": [
+        "Qora",
+        "Jigarrang"
+      ],
+      "price": 780000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/csb3qab4nkdhfdv5r65g/original.jpg",
+        "https://images.uzum.uz/csb3q034nkdhfdv5r61g/original.jpg"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Jun sharf - unisex",
+      "type": "aksessuar",
+      "gender": "unisex",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "H&M",
+      "color": [
+        "Moviy",
+        "Qora"
+      ],
+      "price": 130000,
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/csggsulpq3ghb2qlnme0/original.jpg",
+        "https://images.uzum.uz/csn4rqr4nkdp9ake9id0/original.jpg"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Qo‘lqop - ayol",
+      "type": "aksessuar",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "Nike",
+      "color": [
+        "Qizil"
+      ],
+      "price": 95000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d4fl5ctv2sjnqk4i0cmg/original.jpg",
+        "https://images.uzum.uz/d4g4aglv2sjnqk4i4070/original.jpg"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Qalin sviter - erkak",
+      "type": "kofta",
+      "gender": "erkak",
+      "season": [
+        "qish"
+      ],
+      "material": "paxta",
+      "brend": "Zara",
+      "color": [
+        "Qora",
+        "Oq"
+      ],
+      "price": 320000,
+      "rating": 4.6,
+      "img": [
+        "https://images.uzum.uz/d3r67nbq345s23q6obvg/original.jpg",
+        "https://images.uzum.uz/d3r67q3q345s23q6oc0g/original.jpg"
+      ]
+    },
+    {
+      "id": "21",
+      "title": "Qalin shlyapa - ayol",
+      "type": "aksessuar",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "H&M",
+      "color": [
+        "Qora"
+      ],
+      "price": 60000,
+      "rating": 4.3,
+      "img": [
+        "https://images.uzum.uz/d4paaqjtqdhgicasai50/original.jpg",
+        "https://images.uzum.uz/d4pffu3s2taeh326jg00/original.jpg"
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Issiq etik - erkak",
+      "type": "poyabzal",
+      "gender": "erkak",
+      "season": [
+        "qish"
+      ],
+      "material": "teri",
+      "brend": "Nike",
+      "color": [
+        "Qora",
+        "Jigarrang"
+      ],
+      "price": 820000,
+      "rating": 4.5,
+      "img": [
+        "https://images.uzum.uz/d4882ctv2sjo4rvhcpeg/original.jpg",
+        "https://images.uzum.uz/d4882cuj76ohd6e0nsmg/original.jpg"
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Qalin kurtka - erkak",
+      "type": "kurtka",
+      "gender": "erkak",
+      "season": [
+        "qish"
+      ],
+      "material": "poliester",
+      "brend": "Columbia",
+      "color": [
+        "Qora",
+        "Ko‘k"
+      ],
+      "price": 850000,
+      "rating": 4.7,
+      "img": [
+        "https://images.uzum.uz/d4o3ua3s2taeh326412g/original.jpg",
+        "https://images.uzum.uz/d4o3u4btqdhgicaru2p0/original.jpg"
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Jun sharf - ayol",
+      "type": "aksessuar",
+      "gender": "ayol",
+      "season": [
+        "qish"
+      ],
+      "material": "jun",
+      "brend": "Zara",
+      "color": [
+        "Qizil"
+      ],
+      "price": 120000,
+      "rating": 4.4,
+      "img": [
+        "https://images.uzum.uz/d4dd90ej76ooegrlau2g/original.jpg",
+        "https://images.uzum.uz/d4dd9f5v2sjnqk4h5gjg/original.jpg"
+      ]
+    }
+  ],
+  "gozallik": [
+    {
+      "id": "1",
+      "title": "L'Oreal Revitalift Anti-Age krem",
+      "type": "yuz kremi",
+      "brend": "L'Oreal",
+      "color": [
+        "oq"
+      ],
+      "price": 189000,
+      "oldPrice": 229000,
+      "rating": 4.8,
+      "tavsif": "Terini yoshartiruvchi va ajinlarni kamaytiruvchi krem",
+      "img": [
+        "https://images.uzum.uz/cvrq0gdpb7fbmqmnauqg/original.jpg",
+        "https://images.uzum.uz/ct9umitpb7f7ago7jf60/original.jpg"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Garnier Micellar suv",
+      "type": "tozalovchi",
+      "brend": "Garnier",
+      "color": [
+        "pushti"
+      ],
+      "price": 79000,
+      "rating": 4.7,
+      "tavsif": "Makiyajni tozalovchi micellar suv",
+      "img": [
+        "https://images.uzum.uz/d29ikpj4eu2ok713atj0/original.jpg",
+        "https://images.uzum.uz/d1igcneojia34bc053b0/original.jpg"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Maybelline Fit Me tonal krem",
+      "type": "tonal krem",
+      "brend": "Maybelline",
+      "color": [
+        "bej",
+        "och bej"
+      ],
+      "price": 129000,
+      "rating": 4.6,
+      "tavsif": "Yuz uchun tabiiy rang beruvchi tonal krem",
+      "img": [
+        "https://images.uzum.uz/d50lvartqdhua1usril0/original.jpg"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Nivea Soft yuz kremi",
+      "type": "yuz kremi",
+      "brend": "Nivea",
+      "color": [
+        "oq"
+      ],
+      "price": 99000,
+      "rating": 4.7,
+      "tavsif": "Yumshatuvchi va namlovchi krem",
+      "img": [
+        "https://images.uzum.uz/crglous2gps3jqbg5br0/original.jpg"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "The Ordinary Niacinamide serum",
+      "type": "serum",
+      "brend": "The Ordinary",
+      "color": [
+        "shaffof"
+      ],
+      "price": 149000,
+      "rating": 4.9,
+      "tavsif": "Aknega qarshi va terini silliqlovchi serum",
+      "img": [
+        "https://images.uzum.uz/d2h48md2lln9489nsrb0/original.jpg"
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Dr. Rashel Vitamin C serum",
+      "type": "serum",
+      "brend": "Dr. Rashel",
+      "color": [
+        "sariq"
+      ],
+      "price": 89000,
+      "rating": 4.6,
+      "tavsif": "Yuzni yorituvchi va kollagen beruvchi serum",
+      "img": [
+        "https://images.uzum.uz/d5fl5e3tqdhjp1vekg4g/original.jpg"
+      ]
+    },
+    {
+      "id": "7",
+      "title": "La Roche-Posay Effaclar gel",
+      "type": "tozalovchi",
+      "brend": "La Roche-Posay",
+      "color": [
+        "oq"
+      ],
+      "price": 229000,
+      "rating": 4.9,
+      "tavsif": "Yog‘li teri uchun yuz yuvish geli",
+      "img": [
+        "https://images.uzum.uz/d4rcvq3s2taeh3277gtg/original.jpg"
+      ]
+    },
+    {
+      "id": "8",
+      "title": "Bioaqua Aloe Vera gel",
+      "type": "gel",
+      "brend": "Bioaqua",
+      "color": [
+        "yashil"
+      ],
+      "price": 49000,
+      "rating": 4.5,
+      "tavsif": "Terini tinchlantiruvchi aloe vera geli",
+      "img": [
+        "https://images.uzum.uz/cotk78fj2e4ghqnqbvq0/original.jpg"
+      ]
+    },
+    {
+      "id": "9",
+      "title": "Huda Beauty lab bo‘yog‘i",
+      "type": "lab bo‘yog‘i",
+      "brend": "Huda Beauty",
+      "color": [
+        "qizil",
+        "pushti"
+      ],
+      "price": 159000,
+      "rating": 4.8,
+      "tavsif": "Uzoq saqlanadigan lab bo‘yog‘i",
+      "img": [
+        "https://images.uzum.uz/d5dq1b0jsv1neacsrd8g/original.jpg"
+      ]
+    },
+    {
+      "id": "10",
+      "title": "NYX Professional Makeup palitrası",
+      "type": "ten",
+      "brend": "NYX",
+      "color": [
+        "jigarrang",
+        "bej"
+      ],
+      "price": 199000,
+      "rating": 4.7,
+      "tavsif": "Ko‘z uchun professional ten palitrasi",
+      "img": [
+        "https://images.uzum.uz/cs5ate6fh2vj1qtk3hqg/original.jpg"
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Avon mascara",
+      "type": "tush",
+      "brend": "Avon",
+      "color": [
+        "qora"
+      ],
+      "price": 69000,
+      "rating": 4.5,
+      "tavsif": "Kirpiklar uchun hajm beruvchi tush",
+      "img": [
+        "https://images.uzum.uz/d13cocj3uvppu2ab2il0/original.jpg"
+      ]
+    },
+    {
+      "id": "12",
+      "title": "MAC Studio Fix pudra",
+      "type": "pudra",
+      "brend": "MAC",
+      "color": [
+        "bej"
+      ],
+      "price": 259000,
+      "rating": 4.9,
+      "tavsif": "Yuz uchun professional pudra",
+      "img": [
+        "https://images.uzum.uz/d1ls5943obphus6c1gu0/original.jpg"
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Neutrogena Hydro Boost krem",
+      "type": "yuz kremi",
+      "brend": "Neutrogena",
+      "color": [
+        "ko‘k"
+      ],
+      "price": 179000,
+      "rating": 4.8,
+      "tavsif": "Intensiv namlovchi yuz kremi",
+      "img": [
+        "https://images.uzum.uz/d14k9mq7s4fr083f77b0/original.jpg"
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Batiste quruq shampun",
+      "type": "soch",
+      "brend": "Batiste",
+      "color": [
+        "oq"
+      ],
+      "price": 99000,
+      "rating": 4.6,
+      "tavsif": "Sochni tez tozalovchi quruq shampun",
+      "img": [
+        "https://images.uzum.uz/d577qijtqdhjp1vco1i0/original.jpg"
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Chanel Chance atiri",
+      "type": "parfyum",
+      "brend": "Chanel",
+      "color": [
+        "pushti"
+      ],
+      "price": 990000,
+      "rating": 5,
+      "tavsif": "Ayollar uchun hashamatli atir",
+      "img": [
+        "https://images.uzum.uz/d5e0i9rs2tab83sa12vg/original.jpg"
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Dove tana kremi",
+      "type": "tana kremi",
+      "brend": "Dove",
+      "color": [
+        "oq"
+      ],
+      "price": 59000,
+      "rating": 4.6,
+      "tavsif": "Terini oziqlantiruvchi krem",
+      "img": [
+        "https://images.uzum.uz/d4uok6js2ta3qj5kdrh0/original.jpg"
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Vichy Mineral 89",
+      "type": "serum",
+      "brend": "Vichy",
+      "color": [
+        "shaffof"
+      ],
+      "price": 269000,
+      "rating": 4.9,
+      "tavsif": "Terini mustahkamlovchi serum",
+      "img": [
+        "https://images.uzum.uz/d4m5svdv2sjnqk4k45lg/original.jpg"
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Essence lip gloss",
+      "type": "lab bo‘yog‘i",
+      "brend": "Essence",
+      "color": [
+        "shaffof"
+      ],
+      "price": 49000,
+      "rating": 4.5,
+      "tavsif": "Lablar uchun yaltiroq gloss",
+      "img": [
+        "https://images.uzum.uz/cuvh2dei4n36ls3rtntg/original.jpg"
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Revlon soch lak",
+      "type": "soch",
+      "brend": "Revlon",
+      "color": [
+        "oq"
+      ],
+      "price": 89000,
+      "rating": 4.6,
+      "tavsif": "Sochni mustahkamlovchi lak",
+      "img": [
+        "https://images.uzum.uz/d4qob4bs2taeh32703mg/original.jpg"
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Lancome Hydra Zen krem",
+      "type": "yuz kremi",
+      "brend": "Lancome",
+      "color": [
+        "oq"
+      ],
+      "price": 349000,
+      "rating": 5,
+      "tavsif": "Premium yuz kremi",
+      "img": [
+        "https://images.uzum.uz/d3docdlr1spn6sl2e30g/original.jpg"
+      ]
+    }
+  ],
+  "kanselyariya": [
+    {
+      "id": "1",
+      "title": "Sharikli ruchka",
+      "price": 3000,
+      "brand": "OfficeLine",
+      "category": "kanselyariya",
+      "type": "ruchka",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Sharikli+Ruchka",
+      "rating": 4.5,
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "title": "Gelli ruchka",
+      "price": 5000,
+      "brand": "Pilot",
+      "category": "kanselyariya",
+      "type": "ruchka",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Gelli+Ruchka",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "title": "Rangli ruchkalar",
+      "price": 18000,
+      "brand": "Stabilo",
+      "category": "kanselyariya",
+      "type": "ruchka",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Rangli+Ruchkalar",
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": "4",
+      "title": "Oddiy qalam",
+      "price": 2500,
+      "brand": "Faber Castell",
+      "category": "kanselyariya",
+      "type": "qalam",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Oddiy+Qalam",
+      "rating": 4.4,
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "title": "Rangli qalamlar",
+      "price": 28000,
+      "brand": "Crayola",
+      "category": "kanselyariya",
+      "type": "qalam",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Rangli+Qalamlar",
+      "rating": 4.9,
+      "inStock": true
+    },
+    {
+      "id": "6",
+      "title": "Flomasterlar",
+      "price": 22000,
+      "brand": "Maped",
+      "category": "kanselyariya",
+      "type": "flomaster",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Flomasterlar",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "7",
+      "title": "Doska marker",
+      "price": 9000,
+      "brand": "Deli",
+      "category": "kanselyariya",
+      "type": "marker",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Doska+Marker",
+      "rating": 4.3,
+      "inStock": true
+    },
+    {
+      "id": "8",
+      "title": "Tekst belgilagich",
+      "price": 7000,
+      "brand": "Stabilo",
+      "category": "kanselyariya",
+      "type": "marker",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Tekst+Marker",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": "9",
+      "title": "Katakli daftar",
+      "price": 6000,
+      "brand": "Office",
+      "category": "kanselyariya",
+      "type": "daftar",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Katakli+Daftar",
+      "rating": 4.2,
+      "inStock": true
+    },
+    {
+      "id": "10",
+      "title": "Chiziqli daftar",
+      "price": 6000,
+      "brand": "Office",
+      "category": "kanselyariya",
+      "type": "daftar",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Chiziqli+Daftar",
+      "rating": 4.2,
+      "inStock": true
+    },
+    {
+      "id": "11",
+      "title": "Bloknot",
+      "price": 15000,
+      "brand": "Bruno",
+      "category": "kanselyariya",
+      "type": "bloknot",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Bloknot",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "12",
+      "title": "Reja daftari",
+      "price": 35000,
+      "brand": "Planner",
+      "category": "kanselyariya",
+      "type": "daftar",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Reja+Daftari",
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": "13",
+      "title": "Stikerlar",
+      "price": 8000,
+      "brand": "StickIt",
+      "category": "kanselyariya",
+      "type": "stiker",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Stikerlar",
+      "rating": 4.4,
+      "inStock": true
+    },
+    {
+      "id": "14",
+      "title": "A4 qog‘oz",
+      "price": 65000,
+      "brand": "Xerox",
+      "category": "kanselyariya",
+      "type": "qogoz",
+      "image": "https://dummyimage.com/400x400/000/fff&text=A4+Qogoz",
+      "rating": 4.9,
+      "inStock": true
+    },
+    {
+      "id": "15",
+      "title": "Papka",
+      "price": 12000,
+      "brand": "ErichKrause",
+      "category": "kanselyariya",
+      "type": "papka",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Papka",
+      "rating": 4.5,
+      "inStock": true
+    },
+    {
+      "id": "16",
+      "title": "Fayl papka",
+      "price": 10000,
+      "brand": "ErichKrause",
+      "category": "kanselyariya",
+      "type": "papka",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Fayl+Papka",
+      "rating": 4.4,
+      "inStock": true
+    },
+    {
+      "id": "17",
+      "title": "Chizg‘ich",
+      "price": 5000,
+      "brand": "Maped",
+      "category": "kanselyariya",
+      "type": "olchov",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Chizgich",
+      "rating": 4.3,
+      "inStock": true
+    },
+    {
+      "id": "18",
+      "title": "Qaychi",
+      "price": 14000,
+      "brand": "Maped",
+      "category": "kanselyariya",
+      "type": "asbob",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Qaychi",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": "19",
+      "title": "Stepler",
+      "price": 20000,
+      "brand": "Kangaro",
+      "category": "kanselyariya",
+      "type": "asbob",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Stepler",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": "20",
+      "title": "Yelim",
+      "price": 6000,
+      "brand": "UHU",
+      "category": "kanselyariya",
+      "type": "elim",
+      "image": "https://dummyimage.com/400x400/000/fff&text=Yelim",
+      "rating": 4.5,
+      "inStock": true
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "familiya": "rasulbek",
+      "ism": "Sultonboyev",
+      "otasining_ismi": "Rasulbekivich",
+      "tugilgan_sana": "2010-08-15",
+      "jins": "Erkak",
+      "elektron_pochta": "i67351228@gmail.com",
+      "telefon_raqami": "99 315-44-25",
+      "password": "hashed_password_here"
+    },
+    {
+      "id": "841c",
+      "name": "ibrohim",
+      "businessType": "ytt",
+      "phone": "929384673289",
+      "email": "i7351228@gmail.com",
+      "password": "234565",
+      "createdAt": "2026-03-30T13:16:18.873Z"
+    },
+    {
+      "id": "d3dd",
+      "name": "ibrohim",
+      "businessType": "ytt",
+      "phone": "kimdir@gmail.com",
+      "email": "i7351228@gmail.com",
+      "password": "234565",
+      "createdAt": "2026-03-30T13:23:55.088Z"
+    },
+    {
+      "id": "0436",
+      "name": "ibrohim",
+      "businessType": "ytt",
+      "phone": "993154425",
+      "email": "Ibrohim@gmail.com",
+      "password": "123",
+      "createdAt": "2026-03-30T19:09:25.889Z"
+    }
+  ],
+  "stores": [
+    {
+      "id": "df2d",
+      "sellerId": "d3dd",
+      "sellerName": "ibrohim",
+      "storeName": "samart tehnika",
+      "slug": "toshkent",
+      "shortName": "ZSTEP01",
+      "descriptionUz": "zfdsm,kmjhngbdf",
+      "descriptionRu": "ауквенглноенекупкенг",
+      "status": "pending",
+      "createdAt": "2026-03-30T13:29:14.805Z",
+      "productsCount": 0,
+      "totalSales": 0
+    }
+  ]
+}
